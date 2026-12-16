@@ -13,7 +13,7 @@
   main{max-width:1000px;margin:0 auto;padding:16px 16px 64px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
   .card:hover{transform:translateY(-3px);border-color:#3a4256}
-  .cover{height:110px;display:grid;place-items:center;font-size:2.6rem;font-weight:800;color:#fff;text-shadow:0 2px 8px #0006}
+  .cover{height:150px;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;display:grid;place-items:center;font-size:2.6rem;font-weight:800;color:#fff;text-shadow:0 2px 8px #0006}
   .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
   h2{margin:0;font-size:1.1rem}
   .meta{color:var(--mut);font-size:.85rem}
@@ -36,9 +36,9 @@
 
   // archivos = nombres exactos subidos a la Release; tam solo informativo
   const JUEGOS = [
-    { nombre: 'Black & White',     tam: '2,6 GB', tipo: 'Zip',        archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'] },
-    { nombre: 'Manager Creadores', tam: '180 MB', tipo: 'Instalador', archivos: ['ManagerCreadores-Setup.exe'] },
-    { nombre: 'Fields of Destiny', tam: '3,8 GB', tipo: 'Zip',        archivos: ['Fields-of-Destiny.zip.001', 'Fields-of-Destiny.zip.002'] },
+    { nombre: 'Black & White',     tam: '2,6 GB', tipo: 'Zip',        img: 'img/black-and-white.png',   fondo: 'linear-gradient(90deg,#c8c8c6 50%,#2d2d2d 50%)', archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'] },
+    { nombre: 'Manager Creadores', tam: '180 MB', tipo: 'Instalador', img: 'img/manager-creadores.png', fondo: '#0f131b', archivos: ['ManagerCreadores-Setup.exe'] },
+    { nombre: 'Fields of Destiny', tam: '3,8 GB', tipo: 'Zip',        img: 'img/fields-of-destiny.png', fondo: 'radial-gradient(circle,#4a2f12,#1a0f05)', archivos: ['Fields-of-Destiny.zip.001', 'Fields-of-Destiny.zip.002'] },
     { nombre: 'Tierras de Bruma',  tam: '2 MB',   tipo: 'Instalador', archivos: ['Tierras-de-Bruma-Setup.exe'] },
     { nombre: 'Patch',             tam: '122 MB', tipo: 'Instalador', archivos: ['Patch-Setup-1.4.0.exe'] },
     { nombre: '10mo juego',        tam: '2 MB',   tipo: 'Zip',        archivos: ['10mo-juego.zip'] },
@@ -56,7 +56,8 @@
   document.getElementById('lista').innerHTML = JUEGOS.map(j => {
     const partes = j.archivos.length > 1;
     return `<article class="card">
-      <div class="cover" style="background:${color(j.nombre)}" aria-hidden="true">${iniciales(j.nombre)}</div>
+      ${j.img ? `<div class="cover" role="img" aria-label="Portada de ${esc(j.nombre)}" style="background:url(${j.img}),${j.fondo}"></div>`
+        : `<div class="cover" style="background:${color(j.nombre)}" aria-hidden="true">${iniciales(j.nombre)}</div>`}
       <div class="body">
         <h2>${esc(j.nombre)}</h2>
         <div class="meta">${j.tipo} · ${j.tam}</div>
