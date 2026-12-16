@@ -2,36 +2,69 @@
 <html lang="es">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mis juegos</title>
+<title>MercaLauncher</title>
 <style>
-  body{font-family:system-ui;background:#111;color:#eee;max-width:640px;margin:40px auto;padding:0 16px}
-  ul{padding:0}
-  li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px;margin:8px 0;background:#222;border-radius:8px;list-style:none}
-  a{background:#2a7;color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;white-space:nowrap}
-  small{color:#999}
+  :root{--bg:#0d0f14;--card:#171a22;--line:#262b38;--txt:#e8eaf0;--mut:#8a91a5;--acc:#4ade80;--acc2:#22d3ee}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,Segoe UI,sans-serif;background:radial-gradient(1200px 500px at 50% -200px,#1b2a3a,transparent),var(--bg);color:var(--txt);min-height:100vh}
+  header{text-align:center;padding:56px 16px 24px}
+  h1{margin:0;font-size:clamp(2rem,6vw,3.2rem);letter-spacing:-.02em;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  header p{color:var(--mut);margin:8px 0 0}
+  main{max-width:1000px;margin:0 auto;padding:16px 16px 64px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-3px);border-color:#3a4256}
+  .cover{height:110px;display:grid;place-items:center;font-size:2.6rem;font-weight:800;color:#fff;text-shadow:0 2px 8px #0006}
+  .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  h2{margin:0;font-size:1.1rem}
+  .meta{color:var(--mut);font-size:.85rem}
+  .nota{color:#fbbf24;font-size:.8rem}
+  .btns{display:flex;gap:8px;margin-top:auto;padding-top:10px}
+  a.btn{flex:1;text-align:center;background:var(--acc);color:#06210f;font-weight:700;padding:10px;border-radius:9px;text-decoration:none}
+  a.btn:hover{filter:brightness(1.1)}
+  a.btn:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+  footer{text-align:center;color:var(--mut);font-size:.8rem;padding:0 16px 32px}
 </style>
-<h1>Mis juegos</h1>
-<ul id="lista"></ul>
+<header>
+  <h1>MercaLauncher</h1>
+  <p>Elige un juego y descárgalo para Windows</p>
+</header>
+<main id="lista"></main>
+<footer>Los juegos en 2 partes: guárdalas en la misma carpeta y abre la <b>.001</b> con 7-Zip o WinRAR.</footer>
 <script>
-  // CAMBIA ESTO: tu usuario de GitHub, el nombre del repositorio y la etiqueta de la Release
+  // Tu usuario de GitHub, el repositorio y la etiqueta de la Release
   const USUARIO = 'ElMerca97', REPO = 'MercaLauncher', VERSION = 'v1';
 
-  // archivo = nombre exacto del archivo subido a la Release
+  // archivos = nombres exactos subidos a la Release; tam solo informativo
   const JUEGOS = [
-    { nombre: '1er Juego',          archivos: ['1er-Juego.zip'] },
-    { nombre: 'Tierras de Bruma',   archivos: ['Tierras-de-Bruma-Setup.exe'] },
-    { nombre: 'Fields of Destiny',  archivos: ['Fields-of-Destiny.zip.001', 'Fields-of-Destiny.zip.002'] },
-    { nombre: '7to juego',          archivos: ['7to-juego.zip'] },
-    { nombre: 'Patch',              archivos: ['Patch-Setup-1.4.0.exe'] },
-    { nombre: '10mo juego',         archivos: ['10mo-juego.zip'] },
-    { nombre: 'Black & White',      archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'] },
-    { nombre: 'Manager Creadores',  archivos: ['ManagerCreadores-Setup.exe'] },
+    { nombre: 'Black & White',     tam: '2,6 GB', tipo: 'Zip',        archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'] },
+    { nombre: 'Manager Creadores', tam: '180 MB', tipo: 'Instalador', archivos: ['ManagerCreadores-Setup.exe'] },
+    { nombre: 'Fields of Destiny', tam: '3,8 GB', tipo: 'Zip',        archivos: ['Fields-of-Destiny.zip.001', 'Fields-of-Destiny.zip.002'] },
+    { nombre: 'Tierras de Bruma',  tam: '2 MB',   tipo: 'Instalador', archivos: ['Tierras-de-Bruma-Setup.exe'] },
+    { nombre: 'Patch',             tam: '122 MB', tipo: 'Instalador', archivos: ['Patch-Setup-1.4.0.exe'] },
+    { nombre: '10mo juego',        tam: '2 MB',   tipo: 'Zip',        archivos: ['10mo-juego.zip'] },
+    { nombre: '7to juego',         tam: '12 KB',  tipo: 'Zip',        archivos: ['7to-juego.zip'] },
+    { nombre: '1er Juego',         tam: '10 KB',  tipo: 'Zip',        archivos: ['1er-Juego.zip'] },
   ];
 
   const base = `https://github.com/${USUARIO}/${REPO}/releases/download/${VERSION}/`;
-  document.getElementById('lista').innerHTML = JUEGOS.map(j => `<li><span>${j.nombre}${
-    j.archivos.length > 1 ? `<br><small>${j.archivos.length} partes: descárgalas todas en la misma carpeta y abre la .001 con 7-Zip o WinRAR</small>` : ''}</span><span>${
-    j.archivos.map((a, i) => `<a href="${base}${a}">${j.archivos.length > 1 ? 'Parte ' + (i + 1) : 'Descargar'}</a>`).join(' ')
-  }</span></li>`).join('');
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // color de portada estable a partir del nombre
+  const color = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return `linear-gradient(135deg,hsl(${h} 60% 35%),hsl(${(h + 50) % 360} 70% 22%))`; };
+  // primera y última palabra: "Fields of Destiny" -> FD
+  const iniciales = s => { const w = s.split(/\s+/).filter(x => /\w/.test(x)); return (w[0][0] + (w.length > 1 ? w.at(-1)[0] : '')).toUpperCase(); };
+
+  document.getElementById('lista').innerHTML = JUEGOS.map(j => {
+    const partes = j.archivos.length > 1;
+    return `<article class="card">
+      <div class="cover" style="background:${color(j.nombre)}" aria-hidden="true">${iniciales(j.nombre)}</div>
+      <div class="body">
+        <h2>${esc(j.nombre)}</h2>
+        <div class="meta">${j.tipo} · ${j.tam}</div>
+        ${partes ? `<div class="nota">${j.archivos.length} partes: descarga todas</div>` : ''}
+        <div class="btns">${j.archivos.map((a, i) =>
+          `<a class="btn" href="${base}${a}" aria-label="Descargar ${esc(j.nombre)}${partes ? ' parte ' + (i + 1) : ''}">${partes ? 'Parte ' + (i + 1) : 'Descargar'}</a>`).join('')}</div>
+      </div>
+    </article>`;
+  }).join('');
 </script>
 </html>
