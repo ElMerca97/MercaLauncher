@@ -20,17 +20,17 @@
   const JUEGOS = [
     { nombre: '1er Juego',          archivos: ['1er-Juego.zip'] },
     { nombre: 'Tierras de Bruma',   archivos: ['Tierras-de-Bruma-Setup.exe'] },
-    { nombre: 'Fields of Destiny',  archivos: ['Fields-of-Destiny.zip'] },
+    { nombre: 'Fields of Destiny',  archivos: ['Fields-of-Destiny.zip.001', 'Fields-of-Destiny.zip.002'] },
     { nombre: '7to juego',          archivos: ['7to-juego.zip'] },
     { nombre: 'Patch',              archivos: ['Patch-Setup-1.4.0.exe'] },
     { nombre: '10mo juego',         archivos: ['10mo-juego.zip'] },
-    { nombre: 'Black & White',      archivos: ['Black-and-White.zip'] },
+    { nombre: 'Black & White',      archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'] },
     { nombre: 'Manager Creadores',  archivos: ['ManagerCreadores-Setup.exe'] },
   ];
 
   const base = `https://github.com/${USUARIO}/${REPO}/releases/download/${VERSION}/`;
   document.getElementById('lista').innerHTML = JUEGOS.map(j => `<li><span>${j.nombre}${
-    j.archivos.length > 1 ? `<br><small>${j.archivos.length} partes: descárgalas todas</small>` : ''}</span><span>${
+    j.archivos.length > 1 ? `<br><small>${j.archivos.length} partes: descárgalas todas en la misma carpeta y abre la .001 con 7-Zip o WinRAR</small>` : ''}</span><span>${
     j.archivos.map((a, i) => `<a href="${base}${a}">${j.archivos.length > 1 ? 'Parte ' + (i + 1) : 'Descargar'}</a>`).join(' ')
   }</span></li>`).join('');
 </script>
