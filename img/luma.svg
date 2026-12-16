@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><defs><radialGradient id="g"><stop offset="0" stop-color="#fff9b0"/><stop offset=".4" stop-color="#facc15" stop-opacity=".7"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></radialGradient><linearGradient id="b" x2="0" y2="1"><stop offset="0" stop-color="#0b1340"/><stop offset="1" stop-color="#1e3a5f"/></linearGradient></defs>
-<rect width="600" height="300" fill="url(#b)"/><path d="M0 250 Q150 210 300 245 T600 235 V300 H0Z" fill="#0a2a1f"/>
-<g fill="url(#g)"><circle cx="90" cy="80" r="22"/><circle cx="510" cy="70" r="18"/><circle cx="450" cy="160" r="14"/><circle cx="150" cy="170" r="12"/><circle cx="540" cy="200" r="16"/><circle cx="60" cy="210" r="13"/></g>
-<circle cx="300" cy="150" r="50" fill="url(#g)"/><circle cx="300" cy="150" r="24" fill="#a5f3fc"/><circle cx="292" cy="145" r="4" fill="#0b1340"/><circle cx="308" cy="145" r="4" fill="#0b1340"/>
-<text x="300" y="270" font-family="Trebuchet MS,Segoe UI,sans-serif" font-weight="800" text-anchor="middle" font-size="34" fill="#fef3c7">Luma y las luciérnagas</text></svg>

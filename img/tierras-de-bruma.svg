@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><defs><linearGradient id="s" x2="0" y2="1"><stop offset="0" stop-color="#3b4a5c"/><stop offset="1" stop-color="#a8b5c0"/></linearGradient><linearGradient id="m" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#e5e9ee" stop-opacity=".85"/></linearGradient></defs>
-<rect width="600" height="300" fill="url(#s)"/><path d="M0 200 L120 80 L230 190 L330 60 L470 200 L600 110 V300 H0Z" fill="#2c3a2e"/>
-<g fill="#1a2a1c"><path d="M60 260 l25-70 25 70z"/><path d="M150 270 l30-90 30 90z"/><path d="M420 270 l30-90 30 90z"/><path d="M510 260 l25-70 25 70z"/></g>
-<path d="M300 230 l12-30 12 30 -12 10z" fill="#5eead4"/><rect y="170" width="600" height="130" fill="url(#m)"/>
-<text x="300" y="150" font-family="Trebuchet MS,Segoe UI,sans-serif" font-weight="800" text-anchor="middle" font-size="52" fill="#f8fafc" stroke="#1f2937" stroke-width="2">Tierras de Bruma</text></svg>
