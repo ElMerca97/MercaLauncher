@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis juegos</title>
+<style>
+  body{font-family:system-ui;background:#111;color:#eee;max-width:640px;margin:40px auto;padding:0 16px}
+  ul{padding:0}
+  li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px;margin:8px 0;background:#222;border-radius:8px;list-style:none}
+  a{background:#2a7;color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;white-space:nowrap}
+  small{color:#999}
+</style>
+<h1>Mis juegos</h1>
+<ul id="lista"></ul>
+<script>
+  // CAMBIA ESTO: tu usuario de GitHub, el nombre del repositorio y la etiqueta de la Release
+  const USUARIO = 'ElMerca97', REPO = 'MercaLauncher', VERSION = 'v1';
+
+  // archivo = nombre exacto del archivo subido a la Release
+  const JUEGOS = [
+    { nombre: '1er Juego',          archivos: ['1er-Juego.zip'] },
+    { nombre: 'Tierras de Bruma',   archivos: ['Tierras-de-Bruma-Setup.exe'] },
+    { nombre: 'Fields of Destiny',  archivos: ['Fields-of-Destiny.zip'] },
+    { nombre: '7to juego',          archivos: ['7to-juego.zip'] },
+    { nombre: 'Patch',              archivos: ['Patch-Setup-1.4.0.exe'] },
+    { nombre: '10mo juego',         archivos: ['10mo-juego.zip'] },
+    { nombre: '11vo juego',         archivos: ['11vo-juego.zip'] },
+  ];
+
+  const base = `https://github.com/${USUARIO}/${REPO}/releases/download/${VERSION}/`;
+  document.getElementById('lista').innerHTML = JUEGOS.map(j => `<li><span>${j.nombre}${
+    j.archivos.length > 1 ? `<br><small>${j.archivos.length} partes: descárgalas todas</small>` : ''}</span><span>${
+    j.archivos.map((a, i) => `<a href="${base}${a}">${j.archivos.length > 1 ? 'Parte ' + (i + 1) : 'Descargar'}</a>`).join(' ')
+  }</span></li>`).join('');
+</script>
+</html>
