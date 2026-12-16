@@ -4,62 +4,119 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MercaLauncher</title>
 <style>
-  :root{--bg:#0d0f14;--card:#171a22;--line:#262b38;--txt:#e8eaf0;--mut:#8a91a5;--acc:#4ade80;--acc2:#22d3ee}
+  :root{--bg:#0a0b0f;--side:#111318;--panel:#16191f;--line:#23262e;--txt:#f1f2f4;--mut:#8b909c;--acc:#e8443a;--acc2:#ff6a4d}
   *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,Segoe UI,sans-serif;background:radial-gradient(1200px 500px at 50% -200px,#1b2a3a,transparent),var(--bg);color:var(--txt);min-height:100vh}
-  header{text-align:center;padding:56px 16px 24px}
-  h1{margin:0;font-size:clamp(2rem,6vw,3.2rem);letter-spacing:-.02em;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  header p{color:var(--mut);margin:8px 0 0}
-  main{max-width:1000px;margin:0 auto;padding:16px 16px 64px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
-  .card:hover{transform:translateY(-3px);border-color:#3a4256}
-  .cover{height:150px;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;display:grid;place-items:center;font-size:2.6rem;font-weight:800;color:#fff;text-shadow:0 2px 8px #0006}
-  .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-  h2{margin:0;font-size:1.1rem}
-  .meta{color:var(--mut);font-size:.85rem}
-  .nota{color:#fbbf24;font-size:.8rem}
-  .btns{display:flex;gap:8px;margin-top:auto;padding-top:10px}
-  a.btn{flex:1;text-align:center;background:var(--acc);color:#06210f;font-weight:700;padding:10px;border-radius:9px;text-decoration:none}
-  a.btn:hover{filter:brightness(1.1)}
-  a.btn:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
-  footer{text-align:center;color:var(--mut);font-size:.8rem;padding:0 16px 32px}
+  body{margin:0;font-family:system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--txt);display:grid;grid-template-columns:230px 1fr;min-height:100vh}
+  /* barra lateral */
+  aside{background:var(--side);border-right:1px solid var(--line);padding:22px 14px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;height:100vh}
+  .logo{font-weight:900;font-size:1.25rem;letter-spacing:.02em;padding:0 10px 18px;display:flex;align-items:center;gap:10px}
+  .logo i{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font-style:normal;font-size:.95rem}
+  .sec{color:var(--mut);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;padding:14px 10px 6px}
+  aside button{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;color:#c9ccd3;font-size:.92rem}
+  aside button img{width:28px;height:28px;border-radius:6px;object-fit:cover;background:#000}
+  aside button:hover{background:#1c2028;color:#fff}
+  aside button[aria-current="true"]{background:#22262f;color:#fff;box-shadow:inset 3px 0 0 var(--acc)}
+  aside button:focus-visible{outline:2px solid var(--acc2)}
+  /* contenido */
+  main{min-width:0}
+  .hero{position:relative;min-height:440px;display:flex;align-items:flex-end;padding:40px;overflow:hidden}
+  .hero .arte{position:absolute;inset:0 0 0 42%;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;transition:opacity .3s}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 8%,#0a0b0fcc 40%,transparent 75%),linear-gradient(0deg,var(--bg),transparent 45%)}
+  .info{position:relative;z-index:1;max-width:520px}
+  .tag{display:inline-block;background:#ffffff14;border:1px solid #ffffff22;color:#ddd;font-size:.72rem;padding:4px 10px;border-radius:99px;letter-spacing:.08em;text-transform:uppercase}
+  .info h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:14px 0 8px;line-height:1;letter-spacing:-.02em}
+  .info p{color:#c3c7cf;margin:0 0 22px;line-height:1.5}
+  .acciones{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  a.jugar{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--acc2),var(--acc));color:#fff;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:15px 30px;border-radius:10px;text-decoration:none;box-shadow:0 8px 24px #e8443a44}
+  a.jugar:hover{filter:brightness(1.1)}
+  a.jugar.sec2{background:#ffffff14;box-shadow:none;border:1px solid #ffffff2a}
+  a.jugar:focus-visible{outline:3px solid #fff;outline-offset:2px}
+  .det{color:var(--mut);font-size:.85rem;margin-top:14px}
+  .det b{color:#fbbf24;font-weight:600}
+  /* biblioteca */
+  .biblio{padding:10px 40px 50px}
+  .biblio h2{font-size:1rem;color:var(--mut);font-weight:600;margin:0 0 14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+  .tile{all:unset;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .15s,border-color .15s}
+  .tile:hover{transform:translateY(-4px);border-color:#3a3f4b}
+  .tile[aria-current="true"]{border-color:var(--acc)}
+  .tile:focus-visible{outline:2px solid var(--acc2)}
+  .tile .cover{aspect-ratio:16/9;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important}
+  .tile div:last-child{padding:12px 14px}
+  .tile strong{display:block}
+  .tile small{color:var(--mut)}
+  footer{color:var(--mut);font-size:.78rem;padding:0 40px 30px}
+  @media (max-width:760px){
+    body{grid-template-columns:1fr}
+    aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;padding:12px}
+    .logo{padding:6px 10px}.sec{display:none}
+    .hero{min-height:0;padding:0 0 24px;flex-direction:column;align-items:stretch}.hero .arte{position:relative;inset:auto;height:200px}.hero::after{display:none}.info{padding:20px 24px 0;max-width:none}
+    .biblio,footer{padding-left:24px;padding-right:24px}
+  }
 </style>
-<header>
-  <h1>MercaLauncher</h1>
-  <p>Elige un juego y descárgalo para Windows</p>
-</header>
-<main id="lista"></main>
-<footer>Los juegos en 2 partes: guárdalas en la misma carpeta y abre la <b>.001</b> con 7-Zip o WinRAR.</footer>
+<aside aria-label="Juegos">
+  <div class="logo"><i>M</i>MercaLauncher</div>
+  <div class="sec">Biblioteca</div>
+  <nav id="menu"></nav>
+</aside>
+<main>
+  <section class="hero" aria-live="polite">
+    <div class="arte" id="arte" role="img"></div>
+    <div class="info">
+      <span class="tag" id="genero"></span>
+      <h1 id="titulo"></h1>
+      <p id="desc"></p>
+      <div class="acciones" id="acciones"></div>
+      <div class="det" id="det"></div>
+    </div>
+  </section>
+  <section class="biblio">
+    <h2>Todos los juegos</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+  <footer>Juegos para Windows · Descargas alojadas en GitHub</footer>
+</main>
 <script>
   // Tu usuario de GitHub, el repositorio y la etiqueta de la Release
   const USUARIO = 'ElMerca97', REPO = 'MercaLauncher', VERSION = 'v1';
 
-  // archivos = nombres exactos subidos a la Release; tam solo informativo
+  // archivos = nombres exactos subidos a la Release
   const JUEGOS = [
-    { nombre: 'Black & White',     tam: '2,6 GB', tipo: 'Zip',        img: 'img/black-and-white.png',   fondo: 'linear-gradient(90deg,#c8c8c6 50%,#2d2d2d 50%)', archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'] },
-    { nombre: 'Manager Creadores', tam: '180 MB', tipo: 'Instalador', img: 'img/manager-creadores.png', fondo: '#0f131b', archivos: ['ManagerCreadores-Setup.exe'] },
+    { nombre: 'Black & White', genero: 'RPG de acción', tam: '2,6 GB', tipo: 'Zip',
+      desc: 'La guerra entre BlackHood y WhiteHeck. Elige bando, equípate y abre camino a espadazos.',
+      img: 'img/black-and-white.png', fondo: 'linear-gradient(90deg,#c8c8c6 50%,#2d2d2d 50%)',
+      archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'] },
+    { nombre: 'Manager Creadores', genero: 'Mánager de fútbol', tam: '180 MB', tipo: 'Instalador',
+      desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto.',
+      img: 'img/manager-creadores.png', fondo: '#0f131b',
+      archivos: ['ManagerCreadores-Setup.exe'] },
   ];
 
   const base = `https://github.com/${USUARIO}/${REPO}/releases/download/${VERSION}/`;
+  const $ = id => document.getElementById(id);
   const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  // color de portada estable a partir del nombre
-  const color = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return `linear-gradient(135deg,hsl(${h} 60% 35%),hsl(${(h + 50) % 360} 70% 22%))`; };
-  // primera y última palabra: "Fields of Destiny" -> FD
-  const iniciales = s => { const w = s.split(/\s+/).filter(x => /\w/.test(x)); return (w[0][0] + (w.length > 1 ? w.at(-1)[0] : '')).toUpperCase(); };
+  const bg = j => `url(${j.img}),${j.fondo}`;
 
-  document.getElementById('lista').innerHTML = JUEGOS.map(j => {
-    const partes = j.archivos.length > 1;
-    return `<article class="card">
-      ${j.img ? `<div class="cover" role="img" aria-label="Portada de ${esc(j.nombre)}" style="background:url(${j.img}),${j.fondo}"></div>`
-        : `<div class="cover" style="background:${color(j.nombre)}" aria-hidden="true">${iniciales(j.nombre)}</div>`}
-      <div class="body">
-        <h2>${esc(j.nombre)}</h2>
-        <div class="meta">${j.tipo} · ${j.tam}</div>
-        ${partes ? `<div class="nota">${j.archivos.length} partes: descarga todas</div>` : ''}
-        <div class="btns">${j.archivos.map((a, i) =>
-          `<a class="btn" href="${base}${a}" aria-label="Descargar ${esc(j.nombre)}${partes ? ' parte ' + (i + 1) : ''}">${partes ? 'Parte ' + (i + 1) : 'Descargar'}</a>`).join('')}</div>
-      </div>
-    </article>`;
-  }).join('');
+  function elegir(i) {
+    const j = JUEGOS[i], partes = j.archivos.length > 1;
+    $('arte').style.background = bg(j);
+    $('arte').setAttribute('aria-label', 'Portada de ' + j.nombre);
+    $('genero').textContent = j.genero;
+    $('titulo').textContent = j.nombre;
+    $('desc').textContent = j.desc;
+    $('acciones').innerHTML = j.archivos.map((a, k) =>
+      `<a class="jugar${k ? ' sec2' : ''}" href="${base}${a}">⬇ ${partes ? 'Parte ' + (k + 1) : 'Descargar'}</a>`).join('');
+    $('det').innerHTML = `${j.tipo} · ${j.tam} · Windows` +
+      (partes ? `<br><b>${j.archivos.length} partes:</b> guárdalas en la misma carpeta y abre la .001 con 7-Zip o WinRAR.` : '');
+    document.querySelectorAll('[data-i]').forEach(b => b.setAttribute('aria-current', b.dataset.i == i));
+  }
+
+  $('menu').innerHTML = JUEGOS.map((j, i) =>
+    `<button data-i="${i}"><img src="${j.img}" alt="" style="background:${j.fondo}">${esc(j.nombre)}</button>`).join('');
+  $('grid').innerHTML = JUEGOS.map((j, i) =>
+    `<button class="tile" data-i="${i}"><div class="cover" style="background:${bg(j)}"></div>
+      <div><strong>${esc(j.nombre)}</strong><small>${j.genero} · ${j.tam}</small></div></button>`).join('');
+  document.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { elegir(+b.dataset.i); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  elegir(0);
 </script>
 </html>
