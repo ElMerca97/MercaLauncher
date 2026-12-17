@@ -74,7 +74,7 @@
     <h2>Todos los juegos</h2>
     <div class="grid" id="grid"></div>
   </section>
-  <footer>Juegos para Windows · Descargas alojadas en GitHub</footer>
+  <footer>Juegos para Windows y Android · Descargas alojadas en GitHub</footer>
 </main>
 <script>
   // Tu usuario de GitHub, el repositorio y la etiqueta de la Release
@@ -86,10 +86,15 @@
       desc: 'La guerra entre BlackHood y WhiteHeck. Elige bando, equípate y abre camino a espadazos.',
       img: 'img/black-and-white.png', fondo: 'linear-gradient(90deg,#c8c8c6 50%,#2d2d2d 50%)',
       archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'] },
-    { nombre: 'Manager Creadores', genero: 'Mánager de fútbol', tam: '180 MB', tipo: 'Instalador',
+    { nombre: 'Manager Creadores', genero: 'Mánager de fútbol', tam: '187 MB', tipo: 'Instalador',
       desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto.',
       img: 'img/manager-creadores.png', fondo: '#0f131b',
       archivos: ['ManagerCreadores-Setup.exe'] },
+    { nombre: 'Manager Creadores Móvil', genero: 'Mánager de fútbol', tam: '104 MB', tipo: 'APK', plataforma: 'Android',
+      desc: 'El modo carrera y los partidos en 3D en el celular, con controles táctiles.',
+      img: 'img/manager-creadores.png', fondo: '#0f131b',
+      nota: 'Abrí el APK en el celular y permití instalar apps de origen desconocido. Android 9 o superior.',
+      archivos: ['ManagerCreadores-Android.apk'] },
   ];
 
   const base = `https://github.com/${USUARIO}/${REPO}/releases/download/${VERSION}/`;
@@ -106,8 +111,9 @@
     $('desc').textContent = j.desc;
     $('acciones').innerHTML = j.archivos.map((a, k) =>
       `<a class="jugar${k ? ' sec2' : ''}" href="${base}${a}">⬇ ${partes ? 'Parte ' + (k + 1) : 'Descargar'}</a>`).join('');
-    $('det').innerHTML = `${j.tipo} · ${j.tam} · Windows` +
-      (partes ? `<br><b>${j.archivos.length} partes:</b> guárdalas en la misma carpeta y abre la .001 con 7-Zip o WinRAR.` : '');
+    $('det').innerHTML = `${j.tipo} · ${j.tam} · ${j.plataforma || 'Windows'}` +
+      (partes ? `<br><b>${j.archivos.length} partes:</b> guárdalas en la misma carpeta y abre la .001 con 7-Zip o WinRAR.` : '') +
+      (j.nota ? `<br>${esc(j.nota)}` : '');
     document.querySelectorAll('[data-i]').forEach(b => b.setAttribute('aria-current', b.dataset.i == i));
   }
 
@@ -115,7 +121,7 @@
     `<button data-i="${i}"><img src="${j.img}" alt="" style="background:${j.fondo}">${esc(j.nombre)}</button>`).join('');
   $('grid').innerHTML = JUEGOS.map((j, i) =>
     `<button class="tile" data-i="${i}"><div class="cover" style="background:${bg(j)}"></div>
-      <div><strong>${esc(j.nombre)}</strong><small>${j.genero} · ${j.tam}</small></div></button>`).join('');
+      <div><strong>${esc(j.nombre)}</strong><small>${j.genero} · ${j.plataforma || 'Windows'} · ${j.tam}</small></div></button>`).join('');
   document.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { elegir(+b.dataset.i); window.scrollTo({ top: 0, behavior: 'smooth' }); });
   elegir(0);
 </script>
