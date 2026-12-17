@@ -1,0 +1,32 @@
+// Catálogo de MercaLauncher. Para agregar un juego: sumá un objeto acá y subí sus archivos a la Release.
+// archivos = nombres exactos subidos a la Release (si son varios, se bajan como partes)
+const RELEASE = { usuario: 'ElMerca97', repo: 'MercaLauncher', version: 'v1' };
+
+const JUEGOS = [
+  {
+    id: 'manager-creadores', nombre: 'Manager Creadores', genero: 'Mánager de fútbol', plataforma: 'Windows',
+    tam: '187 MB', tipo: 'Instalador',
+    desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11 y la Final de Campeones.',
+    img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',
+    portada: 'img/mc-portada.jpg', heroImg: 'img/mc-fondo.jpg',
+    fondo: '#0f131b', acento: '#d4a73a',
+    archivos: ['ManagerCreadores-Setup.exe'],
+  },
+  {
+    id: 'manager-creadores-movil', nombre: 'Manager Creadores Móvil', genero: 'Mánager de fútbol', plataforma: 'Android',
+    tam: '104 MB', tipo: 'APK',
+    desc: 'El modo carrera y los partidos en 3D en el celular, con controles táctiles.',
+    img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',
+    portada: 'img/mc-movil-portada.jpg', heroImg: 'img/mc-fondo.jpg',
+    fondo: '#0f131b', acento: '#3a8fd4',
+    nota: 'Abrí el APK en el celular y permití instalar apps de origen desconocido. Android 9 o superior.',
+    archivos: ['ManagerCreadores-Android.apk'],
+  },
+  {
+    id: 'black-and-white', nombre: 'Black & White', genero: 'RPG de acción', plataforma: 'Windows',
+    tam: '2,6 GB', tipo: 'Zip',
+    desc: 'La guerra entre BlackHood y WhiteHeck. Elige bando, equípate y abre camino a espadazos.',
+    img: 'img/black-and-white.png', fondo: 'linear-gradient(90deg,#c8c8c6 50%,#2d2d2d 50%)', acento: '#b8b8b8',
+    archivos: ['Black-and-White.zip.001', 'Black-and-White.zip.002'],
+  },
+];
