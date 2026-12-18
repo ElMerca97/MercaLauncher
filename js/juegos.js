@@ -6,7 +6,7 @@ const JUEGOS = [
   {
     id: 'manager-creadores', nombre: 'Manager Creadores', genero: 'Mánager de fútbol', plataforma: 'Windows',
     tam: '187 MB', tipo: 'Instalador',
-    desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11 y la Final de Campeones.',
+    desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, la Final de Campeones y tiros libres con efecto como en FC.',
     img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',
     portada: 'img/mc-portada.jpg', heroImg: 'img/mc-fondo.jpg',
     fondo: '#0f131b', acento: '#d4a73a',
@@ -15,7 +15,7 @@ const JUEGOS = [
   {
     id: 'manager-creadores-movil', nombre: 'Manager Creadores Móvil', genero: 'Mánager de fútbol', plataforma: 'Android',
     tam: '104 MB', tipo: 'APK',
-    desc: 'El modo carrera y los partidos en 3D en el celular, con controles táctiles.',
+    desc: 'El modo carrera y los partidos en 3D en el celular, con controles táctiles, rosca y tiros libres con efecto.',
     img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',
     portada: 'img/mc-movil-portada.jpg', heroImg: 'img/mc-fondo.jpg',
     fondo: '#0f131b', acento: '#3a8fd4',
