@@ -22,6 +22,8 @@ fetch(`https://api.github.com/repos/${RELEASE.usuario}/${RELEASE.repo}/releases/
   .catch(() => {});
 
 const bytesTexto = s => { const m = /([\d.,]+)\s*(GB|MB)/i.exec(s || ''); return m ? parseFloat(m[1].replace(',', '.')) * (m[2].toUpperCase() === 'GB' ? 1e9 : 1e6) : 0; };
+// versión del juego (juegos.js): en la tarjeta, la portada y la ficha
+const chipVersion = j => j.version ? `<span class="chip">v${esc(j.version)}</span>` : '';
 const bytesDe = j => j.archivos.every(a => assets[a]) ? j.archivos.reduce((t, a) => t + assets[a].tam, 0) : bytesTexto(j.tam);
 const tamTexto = n => n >= 1e9 ? (n / 1e9).toFixed(1).replace('.', ',') + ' GB' : Math.round(n / 1e6) + ' MB';
 const bajadasDe = j => j.archivos.some(a => assets[a]) ? Math.max(...j.archivos.map(a => assets[a]?.bajadas || 0)) : null;
@@ -112,7 +114,7 @@ function tarjeta(j, i = 0) {
   return `<article class="tarjeta" style="--i:${i};${estiloAcento(j)}">
     <a class="tarjeta-link" href="#/juego/${j.id}" aria-label="${esc(j.nombre)}: ver detalles">
       ${poster(j)}
-      <div class="tarjeta-info"><h3>${esc(j.nombre)}</h3><p>${esc(j.genero)} <span class="plat-mini">${esc(j.plataforma)}</span></p></div>
+      <div class="tarjeta-info"><h3>${esc(j.nombre)}</h3><p>${esc(j.genero)} <span class="plat-mini">${esc(j.plataforma)}</span>${j.version ? ` <span class="plat-mini">v${esc(j.version)}</span>` : ''}</p></div>
     </a>
     <span class="estado-mini">${chipEstado(j.id)}</span>
     ${botonFav(j)}
@@ -167,7 +169,7 @@ function vistaInicio() {
       <div class="hero-arte${j.heroImg ? '' : ' compuesta'}" style="${arteFondo(j)}" role="img" aria-label="Imagen de ${esc(j.nombre)}"></div>
       <div class="hero-luz" aria-hidden="true"></div>
       <div class="hero-info">
-        <div class="etiquetas"><span class="chip destacado">Destacado</span><span class="chip">${esc(j.genero)}</span><span class="chip plat">${esc(j.plataforma)}</span>${chipEstado(j.id)}</div>
+        <div class="etiquetas"><span class="chip destacado">Destacado</span><span class="chip">${esc(j.genero)}</span><span class="chip plat">${esc(j.plataforma)}</span>${chipVersion(j)}${chipEstado(j.id)}</div>
         <h1>${esc(j.nombre)}</h1>
         <p>${esc(j.desc)}</p>
         <div class="acciones">${botonesBajar(j)}<a class="btn btn-sec" href="#/juego/${j.id}">Ver detalles</a>${botonFav(j, 'btn btn-sec btn-icono')}</div>
@@ -231,7 +233,7 @@ function vistaJuego(id) {
       <div class="detalle-cuerpo">
         ${poster(j)}
         <div>
-          <div class="etiquetas"><span class="chip">${esc(j.genero)}</span><span class="chip plat">${esc(j.plataforma)}</span>${chipEstado(j.id)}</div>
+          <div class="etiquetas"><span class="chip">${esc(j.genero)}</span><span class="chip plat">${esc(j.plataforma)}</span>${chipVersion(j)}${chipEstado(j.id)}</div>
           <h1>${esc(j.nombre)}</h1>
           <p class="desc">${esc(j.desc)}</p>
           <div class="acciones">${botonesBajar(j)}${descargas[j.id] ? '' : `<button class="btn btn-sec" data-cola="${j.id}">${ico('reloj')}Descargar después</button>`}${botonFav(j, 'btn btn-sec btn-icono')}</div>
@@ -240,7 +242,7 @@ function vistaJuego(id) {
         </div>
       </div>
     </section>
-    <div class="datos escalonar">${dato('Tipo', esc(j.tipo))}${dato('Tamaño', tamTexto(bytesDe(j)))}${dato('Plataforma', esc(j.plataforma))}${dato('Archivos', j.archivos.length)}${dato('Descargas en GitHub', bajadas === null ? '—' : bajadas.toLocaleString('es'))}</div>`;
+    <div class="datos escalonar">${j.version ? dato('Versión', esc(j.version)) : ''}${dato('Tipo', esc(j.tipo))}${dato('Tamaño', tamTexto(bytesDe(j)))}${dato('Plataforma', esc(j.plataforma))}${dato('Archivos', j.archivos.length)}${dato('Descargas en GitHub', bajadas === null ? '—' : bajadas.toLocaleString('es'))}</div>`;
 }
 
 function vistaConfig() {
