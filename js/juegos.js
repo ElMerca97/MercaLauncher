@@ -4,9 +4,9 @@ const RELEASE = { usuario: 'ElMerca97', repo: 'MercaLauncher', version: 'v1' };
 
 const JUEGOS = [
   {
-    id: 'manager-creadores', nombre: 'Manager Creadores', genero: 'Mánager de fútbol', plataforma: 'Windows', version: '1.11',
-    tam: '187 MB', tipo: 'Instalador',
-    desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, menús nuevos, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.',
+    id: 'manager-creadores', nombre: 'Manager Creadores', genero: 'Mánager de fútbol', plataforma: 'Windows', version: '1.12',
+    tam: '194 MB', tipo: 'Instalador',
+    desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.',
     img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',
     portada: 'img/mc-portada.jpg', heroImg: 'img/mc-fondo.jpg',
     fondo: '#0f131b', acento: '#d4a73a',
