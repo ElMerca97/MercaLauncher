@@ -4,8 +4,8 @@ const RELEASE = { usuario: 'ElMerca97', repo: 'MercaLauncher', version: 'v1' };
 
 const JUEGOS = [
   {
-    id: 'manager-creadores', nombre: 'Manager Creadores', genero: 'Mánager de fútbol', plataforma: 'Windows', version: '1.14',
-    tam: '219 MB', tipo: 'Instalador',
+    id: 'manager-creadores', nombre: 'Manager Creadores', genero: 'Mánager de fútbol', plataforma: 'Windows', version: '1.15',
+    tam: '153 MB', tipo: 'Instalador',
     desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, los estadios Centenario, Campeón del Siglo y Gran Parque Central, Maracaná, Wembley, San Siro, Arena de Múnich y Estadio Azteca, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.',
     img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',
     portada: 'img/mc-portada.jpg', heroImg: 'img/mc-fondo.jpg',
@@ -13,8 +13,8 @@ const JUEGOS = [
     archivos: ['ManagerCreadores-Setup.exe'],
   },
   {
-    id: 'manager-creadores-movil', nombre: 'Manager Creadores Móvil', genero: 'Mánager de fútbol', plataforma: 'Android', version: '1.4',
-    tam: '129 MB', tipo: 'APK',
+    id: 'manager-creadores-movil', nombre: 'Manager Creadores Móvil', genero: 'Mánager de fútbol', plataforma: 'Android', version: '1.5',
+    tam: '120 MB', tipo: 'APK',
     desc: 'El modo carrera y los partidos en 3D en el celular, con controles táctiles, rosca, tiros libres con efecto y estadios de Uruguay y de los Mundiales.',
     img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',
     portada: 'img/mc-movil-portada.jpg', heroImg: 'img/mc-fondo.jpg',
