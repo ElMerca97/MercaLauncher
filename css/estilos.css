@@ -300,3 +300,10 @@ body.sin-anim *, body.sin-anim *::before, body.sin-anim *::after { animation: no
   .avisos { right: 12px; left: 12px; bottom: 84px; max-width: none; }
   .buscador kbd { display: none; }
 }
+
+/* botón del launcher de escritorio (solo en pantallas de PC) */
+.app-escritorio { margin-top: auto; width: 100%; }
+.app-escritorio img { width: 18px; height: 18px; border-radius: 5px; }
+.app-nota { color: var(--tenue); font-size: .74rem; line-height: 1.4; padding: 6px 4px 0; }
+.app-escritorio + .app-nota + .lateral-pie { margin-top: 12px; }
+@media (max-width: 1100px) { .app-escritorio, .app-nota { display: none; } }

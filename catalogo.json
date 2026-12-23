@@ -1,0 +1,83 @@
+{
+  "lanzador": {
+    "version": "1.0.0"
+  },
+  "juegos": [
+    {
+      "id": "manager-creadores",
+      "nombre": "Manager Creadores",
+      "genero": "Mánager de fútbol",
+      "plataforma": "Windows",
+      "version": "1.15",
+      "desc": "Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, los estadios Centenario, Campeón del Siglo y Gran Parque Central, Maracaná, Wembley, San Siro, Arena de Múnich y Estadio Azteca, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.",
+      "img": "img/manager-creadores.png",
+      "logo": "img/manager-creadores.png",
+      "portada": "img/mc-portada.jpg",
+      "heroImg": "img/mc-fondo.jpg",
+      "fondo": "#0f131b",
+      "acento": "#d4a73a",
+      "windows": {
+        "exe": "ManagerCreadores.exe",
+        "conservar": [
+          "saves/",
+          "football.config"
+        ],
+        "detectar": [
+          "%LOCALAPPDATA%\\ManagerCreadores"
+        ],
+        "completo": {
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.15.zip",
+          "tam": 158940212,
+          "sha256": "de478f58f2c4a138a6374abee37751486ae4cf34148b0ae363b2d5a70e6939d2"
+        },
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.15-manifiesto.json",
+        "parches": []
+      }
+    },
+    {
+      "id": "manager-creadores-movil",
+      "nombre": "Manager Creadores Móvil",
+      "genero": "Mánager de fútbol",
+      "plataforma": "Android",
+      "version": "1.5",
+      "desc": "El modo carrera y los partidos en 3D en el celular, con controles táctiles, rosca, tiros libres con efecto y estadios de Uruguay y de los Mundiales.",
+      "img": "img/manager-creadores.png",
+      "logo": "img/manager-creadores.png",
+      "portada": "img/mc-movil-portada.jpg",
+      "heroImg": "img/mc-fondo.jpg",
+      "fondo": "#0f131b",
+      "acento": "#3a8fd4",
+      "nota": "Abrí el APK en el celular y permití instalar apps de origen desconocido. Android 9 o superior.",
+      "android": {
+        "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-Android.apk",
+        "tam": 120333004
+      }
+    },
+    {
+      "id": "black-and-white",
+      "nombre": "Black & White",
+      "genero": "RPG de acción",
+      "plataforma": "Windows",
+      "desc": "La guerra entre BlackHood y WhiteHeck. Elige bando, equípate y abre camino a espadazos.",
+      "img": "img/black-and-white.png",
+      "fondo": "linear-gradient(90deg,#c8c8c6 50%,#2d2d2d 50%)",
+      "acento": "#b8b8b8",
+      "windows": {
+        "exe": null,
+        "conservar": [],
+        "completo": {
+          "partes": [
+            {
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/Black-and-White.zip.001",
+              "tam": 1992294400
+            },
+            {
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/Black-and-White.zip.002",
+              "tam": 638325771
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
