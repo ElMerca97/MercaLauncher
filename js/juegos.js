@@ -4,7 +4,7 @@ const RELEASE = { usuario: 'ElMerca97', repo: 'MercaLauncher', version: 'v1' };
 
 const JUEGOS = [
   {
-    id: 'manager-creadores', nombre: 'Manager Creadores', genero: 'Mánager de fútbol', plataforma: 'Windows', version: '1.16',
+    id: 'manager-creadores', nombre: 'Manager Creadores', genero: 'Mánager de fútbol', plataforma: 'Windows', version: '1.17',
     tam: '153 MB', tipo: 'Instalador',
     desc: 'Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, los estadios Centenario, Campeón del Siglo y Gran Parque Central, Maracaná, Wembley, San Siro, Arena de Múnich y Estadio Azteca, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.',
     img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',

@@ -8,7 +8,7 @@
       "nombre": "Manager Creadores",
       "genero": "Mánager de fútbol",
       "plataforma": "Windows",
-      "version": "1.16",
+      "version": "1.17",
       "desc": "Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, los estadios Centenario, Campeón del Siglo y Gran Parque Central, Maracaná, Wembley, San Siro, Arena de Múnich y Estadio Azteca, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.",
       "img": "img/manager-creadores.png",
       "logo": "img/manager-creadores.png",
@@ -26,11 +26,11 @@
           "%LOCALAPPDATA%\\ManagerCreadores"
         ],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.16.zip",
-          "tam": 158943866,
-          "sha256": "49acec7e24bc46e4a240abc89b3c7ec932913d402612edcf67a6ed459dedce6a"
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.17.zip",
+          "tam": 158973652,
+          "sha256": "0a3f5b81704a69313e1d8578716a8462b23de76b4d1df4b4ad63db9d54db4006"
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.16-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.17-manifiesto.json",
         "parches": [
           {
             "desde": "1.15",
@@ -38,6 +38,13 @@
             "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-parche-1.15-1.16.zip",
             "tam": 2021006,
             "sha256": "5559644bf130294572097134bdb4da09b2493d26b13ff0318402fd8497770244"
+          },
+          {
+            "desde": "1.16",
+            "hasta": "1.17",
+            "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-parche-1.16-1.17.zip",
+            "tam": 2050792,
+            "sha256": "039699ce13cec0d5dc5b0c4152006aff9df120b458c9462d92200f9774eedc59"
           }
         ]
       }
