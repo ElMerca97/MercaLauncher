@@ -8,7 +8,7 @@
       "nombre": "Manager Creadores",
       "genero": "Mánager de fútbol",
       "plataforma": "Windows",
-      "version": "1.18",
+      "version": "1.19",
       "desc": "Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, los estadios Centenario, Campeón del Siglo y Gran Parque Central, Maracaná, Wembley, San Siro, Arena de Múnich y Estadio Azteca, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.",
       "img": "img/manager-creadores.png",
       "logo": "img/manager-creadores.png",
@@ -26,11 +26,11 @@
           "%LOCALAPPDATA%\\ManagerCreadores"
         ],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.18.zip",
-          "tam": 163586149,
-          "sha256": "00950c6e3e2b005dfa239a39acaa43c6bde9ace6915a20f87dc8bdf4211f14ca"
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.19.zip",
+          "tam": 227423807,
+          "sha256": "c3f67e5bc8786b4a720681c00b90c2299291626e4ff475799672c8b50c8d15b9"
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.18-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.19-manifiesto.json",
         "parches": [
           {
             "desde": "1.15",
@@ -52,6 +52,13 @@
             "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-parche-1.17-1.18.zip",
             "tam": 6685419,
             "sha256": "126b27df36cadff1d1e823a0dcca78ba691f37551ecc1f611c2d7dc6ea8d0eff"
+          },
+          {
+            "desde": "1.18",
+            "hasta": "1.19",
+            "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-parche-1.18-1.19.zip",
+            "tam": 66239640,
+            "sha256": "8221d13f896962aa8695822d9bc514128aadfe5ee8671c8cb8f04841a860305a"
           }
         ]
       }
