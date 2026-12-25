@@ -13,9 +13,9 @@ const JUEGOS = [
     archivos: ['ManagerCreadores-Setup.exe'],
   },
   {
-    id: 'manager-creadores-movil', nombre: 'Manager Creadores Móvil', genero: 'Mánager de fútbol', plataforma: 'Android', version: '1.5',
-    tam: '120 MB', tipo: 'APK',
-    desc: 'El modo carrera y los partidos en 3D en el celular, con controles táctiles, rosca, tiros libres con efecto y estadios de Uruguay y de los Mundiales.',
+    id: 'manager-creadores-movil', nombre: 'Manager Creadores Móvil', genero: 'Mánager de fútbol', plataforma: 'Android', version: '1.6',
+    tam: '189 MB', tipo: 'APK',
+    desc: 'El modo carrera y los partidos en 3D en el celular, con la Liga Creadores y 45 clubes del mundo, controles táctiles, rosca, tiros libres con efecto y estadios de Uruguay y de los Mundiales.',
     img: 'img/manager-creadores.png', logo: 'img/manager-creadores.png',
     portada: 'img/mc-movil-portada.jpg', heroImg: 'img/mc-fondo.jpg',
     fondo: '#0f131b', acento: '#3a8fd4',
