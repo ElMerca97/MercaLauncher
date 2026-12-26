@@ -83,6 +83,31 @@
       }
     },
     {
+      "id": "cenizal-online",
+      "nombre": "Cenizal Online",
+      "genero": "MMORPG",
+      "plataforma": "Windows",
+      "version": "0.6",
+      "desc": "Un reino en ceniza y ocho maneras de haber vuelto. Jugá solo, hosteá tu mundo o unite al de un amigo con una invitación. Ocho clases con tres roles cada una (daño, tanque, sanador o apoyo) que elegís con un árbol de talentos, grupos de hasta 5, cinco regiones con ciudades, misiones y jefes, y botín con rarezas.",
+      "img": "img/cenizal.png",
+      "logo": "img/cenizal.png",
+      "portada": "img/cenizal-portada.jpg",
+      "heroImg": "img/cenizal-fondo.jpg",
+      "fondo": "#140d0a",
+      "acento": "#e07a2f",
+      "windows": {
+        "exe": "CenizalOnline.exe",
+        "conservar": [],
+        "completo": {
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/CenizalOnline-0.6.zip",
+          "tam": 48300305,
+          "sha256": "181d0a773ab2c94f588beaf109778c1802b680cd74c0d8d7ceada361ea568aca"
+        },
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/CenizalOnline-0.6-manifiesto.json",
+        "parches": []
+      }
+    },
+    {
       "id": "black-and-white",
       "nombre": "Black & White",
       "genero": "RPG de acción",

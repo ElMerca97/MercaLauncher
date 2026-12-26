@@ -23,6 +23,16 @@ const JUEGOS = [
     archivos: ['ManagerCreadores-Android.apk'],
   },
   {
+    id: 'cenizal-online', nombre: 'Cenizal Online', genero: 'MMORPG', plataforma: 'Windows', version: '0.6',
+    tam: '46 MB', tipo: 'Zip',
+    desc: 'Un reino en ceniza y ocho maneras de haber vuelto. Jugá solo, hosteá tu mundo o unite al de un amigo con una invitación. Ocho clases con tres roles cada una (daño, tanque, sanador o apoyo) que elegís con un árbol de talentos, grupos de hasta 5, cinco regiones con ciudades, misiones y jefes, y botín con rarezas.',
+    img: 'img/cenizal.png', logo: 'img/cenizal.png',
+    portada: 'img/cenizal-portada.jpg', heroImg: 'img/cenizal-fondo.jpg',
+    fondo: '#140d0a', acento: '#e07a2f',
+    nota: 'Descomprimí el zip y abrí CenizalOnline.exe. Para jugar juntos, todos tienen que tener la misma versión.',
+    archivos: ['CenizalOnline-0.6.zip'],
+  },
+  {
     id: 'black-and-white', nombre: 'Black & White', genero: 'RPG de acción', plataforma: 'Windows',
     tam: '2,6 GB', tipo: 'Zip',
     desc: 'La guerra entre BlackHood y WhiteHeck. Elige bando, equípate y abre camino a espadazos.',
