@@ -131,7 +131,33 @@
         },
         "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterTactico-0.1-manifiesto.json",
         "parches": []
-      }
+      },
+      "capturas": [
+        [
+          "img/shooter-captura-1.jpg",
+          "Sala con los dos equipos y los bots"
+        ],
+        [
+          "img/shooter-captura-2.jpg",
+          "Ronda PvP"
+        ],
+        [
+          "img/shooter-captura-5.jpg",
+          "Marcador con Tab"
+        ],
+        [
+          "img/shooter-captura-3.jpg",
+          "Gimnasio de la escuela"
+        ],
+        [
+          "img/shooter-captura-4.jpg",
+          "Garaje del condominio"
+        ],
+        [
+          "img/shooter-captura-6.jpg",
+          "Patio de la escuela"
+        ]
+      ]
     },
     {
       "id": "black-and-white",
