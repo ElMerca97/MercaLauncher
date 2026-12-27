@@ -242,7 +242,8 @@ function vistaJuego(id) {
         </div>
       </div>
     </section>
-    <div class="datos escalonar">${j.version ? dato('Versión', esc(j.version)) : ''}${dato('Tipo', esc(j.tipo))}${dato('Tamaño', tamTexto(bytesDe(j)))}${dato('Plataforma', esc(j.plataforma))}${dato('Archivos', j.archivos.length)}${dato('Descargas en GitHub', bajadas === null ? '—' : bajadas.toLocaleString('es'))}</div>`;
+    <div class="datos escalonar">${j.version ? dato('Versión', esc(j.version)) : ''}${dato('Tipo', esc(j.tipo))}${dato('Tamaño', tamTexto(bytesDe(j)))}${dato('Plataforma', esc(j.plataforma))}${dato('Archivos', j.archivos.length)}${dato('Descargas en GitHub', bajadas === null ? '—' : bajadas.toLocaleString('es'))}</div>
+    ${j.capturas ? `<h2 class="sub">Capturas</h2><div class="capturas">${j.capturas.map(([src, texto]) => `<a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${esc(texto)}" loading="lazy"></a>`).join('')}</div>` : ''}`;
 }
 
 function vistaConfig() {
