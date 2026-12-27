@@ -87,8 +87,8 @@
       "nombre": "Cenizal Online",
       "genero": "MMORPG",
       "plataforma": "Windows",
-      "version": "0.7",
-      "desc": "Un reino en ceniza y ocho maneras de haber vuelto. Jugá solo, hosteá tu mundo o unite al de un amigo con una invitación. Ocho clases con tres roles cada una (daño, tanque, sanador o apoyo) que elegís con un árbol de talentos, grupos de hasta 5, cinco regiones con ciudades, misiones, jefes y eventos abiertos de escolta y defensa, y botín con rarezas.",
+      "version": "0.8",
+      "desc": "Un reino en ceniza y ocho maneras de haber vuelto. Jugá solo, hosteá tu mundo o unite al de un amigo con una invitación. Ocho clases con tres roles cada una (daño, tanque, sanador o apoyo) que elegís con un árbol de talentos, grupos de hasta 5, diez regiones con su rango de nivel, ciudades, misiones, jefes, cinco mazmorras y eventos abiertos de escolta y defensa, y botín con rarezas.",
       "img": "img/cenizal.png",
       "logo": "img/cenizal.png",
       "portada": "img/cenizal-portada.jpg",
@@ -99,11 +99,11 @@
         "exe": "CenizalOnline.exe",
         "conservar": [],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/CenizalOnline-0.7.zip",
-          "tam": 48833516,
-          "sha256": "0811cefd4ad02834a2000db9c7f1ced72a9fd0150020885096fe07f755fe9c93"
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/CenizalOnline-0.8.zip",
+          "tam": 55701200,
+          "sha256": "10b9a4e678d1d6b57ae1c9748f4a7e6a30b5c1009e5b2220c98f26c483703819"
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/CenizalOnline-0.7-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/CenizalOnline-0.8-manifiesto.json",
         "parches": []
       }
     },
