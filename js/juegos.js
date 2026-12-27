@@ -51,7 +51,7 @@ const JUEGOS = [
     archivos: ['ShooterTactico-0.1.zip'],
   },
   {
-    id: 'mision-time', nombre: 'Misión: Time (beta)', genero: 'Acción histórica', plataforma: 'Windows', version: '0.1',
+    id: 'mision-time', nombre: 'Misión: Time (beta)', genero: 'Acción histórica', plataforma: 'Windows', version: '0.2',
     tam: '46 MB', tipo: 'Zip',
     desc: 'Mod no oficial y gratuito de Medal of Honor: Allied Assault sobre el motor libre OpenMoHAA. Entrá al Museo del Tiempo, elegí un cuadro y viajá a su época: diez misiones entre 1817 y 1978, de los Andes a Kolwezi, con un jugador de Maldonado Creadores al lado en cada una y una noche final con dos cierres. Multijugador de hasta 16 personas en cinco mapas, con diez tipos de arma y bots. No incluye archivos de Electronic Arts ni está respaldado por ellos: la primera vez baja la demo gratuita desde Internet Archive (178 MB) y arma el juego en tu PC. Es una beta: puede tener errores.',
     img: 'img/mision-time.png', logo: 'img/mision-time.png',
@@ -67,7 +67,7 @@ const JUEGOS = [
       ['img/mision-time-captura-6.jpg', 'Con bazuca en el Campo nevado'],
       ['img/mision-time-captura-7.jpg', 'Diez tipos de arma'],
     ],
-    archivos: ['MisionTime-0.1.zip'],
+    archivos: ['MisionTime-0.2.zip'],
   },
   {
     id: 'black-and-white', nombre: 'Black & White', genero: 'RPG de acción', plataforma: 'Windows',
