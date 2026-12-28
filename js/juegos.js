@@ -23,14 +23,14 @@ const JUEGOS = [
     archivos: ['ManagerCreadores-Android.apk'],
   },
   {
-    id: 'cenizal-online', nombre: 'Cenizal Online', genero: 'MMORPG', plataforma: 'Windows', version: '0.8',
-    tam: '53 MB', tipo: 'Zip',
-    desc: 'Un reino en ceniza y ocho maneras de haber vuelto. Jugá solo, hosteá tu mundo o unite al de un amigo con una invitación. Ocho clases con tres roles cada una (daño, tanque, sanador o apoyo) que elegís con un árbol de talentos, grupos de hasta 5, diez regiones con su rango de nivel, ciudades, misiones, jefes, cinco mazmorras y eventos abiertos de escolta y defensa, y botín con rarezas.',
+    id: 'cenizal-online', nombre: 'Cenizal Online', genero: 'MMORPG', plataforma: 'Windows', version: '0.11',
+    tam: '59 MB', tipo: 'Zip',
+    desc: 'Un reino en ceniza y ocho maneras de haber vuelto. Jugá solo, hosteá tu mundo o unite al de un amigo con una invitación. Ocho clases con tres roles cada una (daño, tanque, sanador o apoyo) que elegís con un árbol de talentos, armas distintas para cada clase que mejorás con el herrero, monturas, grupos de hasta 5, diez regiones con su rango de nivel, ciudades, misiones, jefes, cinco mazmorras y eventos abiertos de escolta y defensa, secretos y mini jefes, portales, mercado y botín con rarezas.',
     img: 'img/cenizal.png', logo: 'img/cenizal.png',
     portada: 'img/cenizal-portada.jpg', heroImg: 'img/cenizal-fondo.jpg',
     fondo: '#140d0a', acento: '#e07a2f',
     nota: 'Descomprimí el zip y abrí CenizalOnline.exe. Para jugar juntos, todos tienen que tener la misma versión.',
-    archivos: ['CenizalOnline-0.8.zip'],
+    archivos: ['CenizalOnline-0.11.zip'],
   },
   {
     id: 'shooter-tactico', nombre: 'Shooter Táctico (beta)', genero: 'Shooter táctico', plataforma: 'Windows', version: '0.1',
