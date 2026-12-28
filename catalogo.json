@@ -8,7 +8,7 @@
       "nombre": "Manager Creadores",
       "genero": "Mánager de fútbol",
       "plataforma": "Windows",
-      "version": "1.19",
+      "version": "1.20",
       "desc": "Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, los estadios Centenario, Campeón del Siglo y Gran Parque Central, Maracaná, Wembley, San Siro, Arena de Múnich y Estadio Azteca, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.",
       "img": "img/manager-creadores.png",
       "logo": "img/manager-creadores.png",
@@ -26,11 +26,11 @@
           "%LOCALAPPDATA%\\ManagerCreadores"
         ],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.19.zip",
-          "tam": 227423807,
-          "sha256": "c3f67e5bc8786b4a720681c00b90c2299291626e4ff475799672c8b50c8d15b9"
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.20.zip",
+          "tam": 227456700,
+          "sha256": "865e74a54eadd0c9706ea2b26d85f26c803f6188cf5df42b3d97ec5ae5c6898a"
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.19-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.20-manifiesto.json",
         "parches": [
           {
             "desde": "1.15",
@@ -59,6 +59,13 @@
             "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-parche-1.18-1.19.zip",
             "tam": 66239640,
             "sha256": "8221d13f896962aa8695822d9bc514128aadfe5ee8671c8cb8f04841a860305a"
+          },
+          {
+            "desde": "1.19",
+            "hasta": "1.20",
+            "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-parche-1.19-1.20.zip",
+            "tam": 2150655,
+            "sha256": "ca0389064940489ec73122c79a053cb05d845bd5c2a21cf31fd0bdbb8895874d"
           }
         ]
       }
