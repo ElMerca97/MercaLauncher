@@ -126,27 +126,39 @@
       "nombre": "Shooter Táctico (beta)",
       "genero": "Shooter táctico",
       "plataforma": "Windows",
-      "version": "0.1",
-      "desc": "Shooter táctico en primera persona donde una bala puede decidir la ronda. Rescata rehenes en cooperativo o enfrenta a otro equipo en rondas PvP de hasta 12 contra 12, con bots para completar los dos lados. Siete mapas (edificio, condominio, hotel, escuela, fábrica, banco y mercado), balas que atraviesan puertas y paredes finas, heridas según la parte del cuerpo, granadas cegadoras, escudo, cámara bajo la puerta y editor de personaje. Es una beta: puede tener errores.",
+      "version": "0.2",
+      "desc": "Shooter táctico en primera persona donde una bala puede decidir la ronda. Rescata rehenes en cooperativo o enfrenta a otro equipo en rondas PvP de hasta 12 contra 12, con bots para completar los dos lados. Siete mapas (edificio, condominio, hotel, escuela, fábrica, banco y mercado), balas que atraviesan puertas y paredes finas, heridas según la parte del cuerpo, cinco armas principales con miras, láser y silenciador, mapas de noche con visión nocturna, granadas cegadoras, escudo, cámara bajo la puerta y editor de personaje. Es una beta: puede tener errores.",
       "img": "img/shooter.png",
       "logo": "img/shooter.png",
       "portada": "img/shooter-portada.jpg",
       "heroImg": "img/shooter-fondo.jpg",
       "fondo": "#0f151b",
       "acento": "#f2bf4d",
-      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión. 2) Uno entra en Jugar > Crear servidor, elige modo y mapa, suma bots si faltan jugadores y toca Empezar. 3) En la misma red Wi-Fi o cable, la partida aparece sola en la lista de los demás. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen «Unirse por IP» con la IP de VPN de quien creó la partida; o quien la crea abre el puerto UDP 24545 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permite el acceso.",
+      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión (la 0.2 no juega con la 0.1). 2) Uno entra en Jugar > Crear servidor, elige modo y mapa, suma bots si faltan jugadores y toca Empezar. 3) En la misma red Wi-Fi o cable, la partida aparece sola en la lista de los demás. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen «Unirse por IP» con la IP de VPN de quien creó la partida; o quien la crea abre el puerto UDP 24545 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permite el acceso.",
       "windows": {
         "exe": "ShooterTactico.exe",
         "conservar": [],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterTactico-0.1.zip",
-          "tam": 147414885,
-          "sha256": "de5c44dcf57e8730ffc7e9dc34730ffb283d583914889e7cc4301cbc1bbeb7f7"
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterTactico-0.2.zip",
+          "tam": 171792113,
+          "sha256": "d4a4bac0e2e7c12e782ef48a66ffdf3dba42e33a5b978f7c32af63fe67b75c25"
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterTactico-0.1-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterTactico-0.2-manifiesto.json",
         "parches": []
       },
       "capturas": [
+        [
+          "img/shooter-captura-7.jpg",
+          "Visión nocturna y láser"
+        ],
+        [
+          "img/shooter-captura-8.jpg",
+          "El edificio de noche"
+        ],
+        [
+          "img/shooter-captura-9.jpg",
+          "Caja de equipamiento"
+        ],
         [
           "img/shooter-captura-1.jpg",
           "Sala con los dos equipos y los bots"
