@@ -257,50 +257,50 @@
       "nombre": "Rumbo al Este (beta)",
       "genero": "Viajes y conducción",
       "plataforma": "Windows",
-      "version": "0.1",
-      "desc": "Viaje cooperativo en motorhome por la Ruta Interbalnearia, todo en primera persona. Manejá, caminá por adentro mientras otro conduce, cociná, comé y dormí: el cansancio obliga a turnarse al volante. Hasta 6 personas, o solo. Tramo de prueba de 11 km entre Atlántida y Parque del Plata hecho sobre el mapa real, con tránsito, espejos que funcionan, estaciones de servicio y mejoras para el motor, los frenos, los neumáticos, el tanque y la cama. Es una beta: puede tener errores.",
+      "version": "0.2",
+      "desc": "Viaje cooperativo en motorhome por rutas reales, todo en primera persona. Dos recorridos: Atlántida - Punta del Este (91 km, Uruguay) y la Ruta 40 por los Siete Lagos (109 km, Argentina), con su flora, su fauna y clima cambiante. Manejá, caminá por adentro mientras otro conduce, cociná y dormí: el cansancio obliga a turnarse. Ganá dinero con encargos, pintando casas, juntando basura, vendiendo comida o fotografiando animales. Decorá el motorhome por dentro y por fuera, con stickers y tu matrícula. Hasta 6 personas, o solo, con lista de partidas online y gráficos de Cartón a 4K. Es una beta: puede tener errores.",
       "img": "img/rumbo.png",
       "logo": "img/rumbo.png",
       "portada": "img/rumbo-portada.jpg",
       "heroImg": "img/rumbo-fondo.jpg",
       "fondo": "#0f1722",
       "acento": "#e2552f",
-      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión. 2) Uno toca «Crear viaje». 3) Los demás escriben la IP de esa PC y tocan «Unirse a la IP»: en la misma red Wi-Fi o cable es la IP local. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen la IP de VPN de quien creó el viaje; o quien lo crea abre el puerto UDP 7777 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permití el acceso. WASD para moverse y manejar, E para usar, F para comer, H bocina, R grúa.",
+      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión. 2) Uno entra en «Crear partida»; el código de 5 letras aparece arriba a la izquierda. 3) Los demás entran en «Partidas online» y la eligen de la lista o escriben el código. Al crear una partida, tu dirección IP se comparte cifrada para que los demás puedan conectarse. Si algún router no deja pasar: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y escriban la IP de VPN de quien creó la partida. Si Windows pregunta por el firewall, permití el acceso. WASD moverse y manejar, E usar, F comer, G GPS, M mapa, C foto, H bocina, R grúa. ¿Va lento? Bajá los gráficos en el menú.",
       "windows": {
         "exe": "RumboAlEste.exe",
         "conservar": [],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.1.zip",
-          "tam": 87925960,
-          "sha256": "630e4bb98efad1af5978665977a6d0af74025b425cde7fe07b8ab15494af9196"
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.2.zip",
+          "tam": 205955889,
+          "sha256": "53070cf33bac07b3c71485ba3d0156ae27418a8de3214ea97e1db9335ad0d852"
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.1-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.2-manifiesto.json",
         "parches": []
       },
       "capturas": [
         [
           "img/rumbo-captura-1.jpg",
-          "Al volante"
+          "Ruta 40, Siete Lagos"
         ],
         [
           "img/rumbo-captura-2.jpg",
-          "El interior del motorhome"
+          "Decorá el motorhome"
         ],
         [
           "img/rumbo-captura-3.jpg",
-          "Cocinando en ruta"
+          "El interior a tu gusto"
         ],
         [
           "img/rumbo-captura-4.jpg",
-          "Estación de servicio"
+          "Pintar casas para ganar dinero"
         ],
         [
           "img/rumbo-captura-5.jpg",
-          "En la Interbalnearia"
+          "GPS con todos los trabajos"
         ],
         [
           "img/rumbo-captura-6.jpg",
-          "Los barrios junto a la ruta"
+          "Lluvia camino a Punta del Este"
         ]
       ]
     },
