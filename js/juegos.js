@@ -73,6 +73,22 @@ const JUEGOS = [
     archivos: ['MisionTime-0.2.zip'],
   },
   {
+    id: 'rumbo-al-este', nombre: 'Rumbo al Este (beta)', genero: 'Viajes y conducción', plataforma: 'Windows', version: '0.1',
+    tam: '84 MB', tipo: 'Zip',
+    desc: 'Viaje cooperativo en motorhome por la Ruta Interbalnearia, todo en primera persona. Manejá, caminá por adentro mientras otro conduce, cociná, comé y dormí: el cansancio obliga a turnarse al volante. Hasta 6 personas, o solo. Tramo de prueba de 11 km entre Atlántida y Parque del Plata hecho sobre el mapa real, con tránsito, espejos que funcionan, estaciones de servicio y mejoras para el motor, los frenos, los neumáticos, el tanque y la cama. Es una beta: puede tener errores.',
+    img: 'img/rumbo.png', logo: 'img/rumbo.png', portada: 'img/rumbo-portada.jpg', heroImg: 'img/rumbo-fondo.jpg', fondo: '#0f1722', acento: '#e2552f',
+    nota: 'Descomprimí el zip y abrí RumboAlEste.exe. Cómo jugar multijugador: 1) Todos instalan la misma versión. 2) Uno toca «Crear viaje». 3) Los demás escriben la IP de esa PC y tocan «Unirse a la IP»: en la misma red Wi-Fi o cable es la IP local. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen la IP de VPN de quien creó el viaje; o quien lo crea abre el puerto UDP 7777 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permití el acceso. WASD para moverse y manejar, E para usar, F para comer, H bocina, R grúa.',
+    capturas: [
+      ['img/rumbo-captura-1.jpg', 'Al volante'],
+      ['img/rumbo-captura-2.jpg', 'El interior del motorhome'],
+      ['img/rumbo-captura-3.jpg', 'Cocinando en ruta'],
+      ['img/rumbo-captura-4.jpg', 'Estación de servicio'],
+      ['img/rumbo-captura-5.jpg', 'En la Interbalnearia'],
+      ['img/rumbo-captura-6.jpg', 'Los barrios junto a la ruta'],
+    ],
+    archivos: ['RumboAlEste-0.1.zip'],
+  },
+  {
     id: 'black-and-white', nombre: 'Black & White', genero: 'RPG de acción', plataforma: 'Windows',
     tam: '2,6 GB', tipo: 'Zip',
     desc: 'La guerra entre BlackHood y WhiteHeck. Elige bando, equípate y abre camino a espadazos.',
