@@ -264,37 +264,45 @@
       "nombre": "Rumbo al Este (beta)",
       "genero": "Viajes y conducción",
       "plataforma": "Windows",
-      "version": "0.4",
-      "desc": "Viaje cooperativo en motorhome por rutas reales de Uruguay y Argentina, todo en primera persona. Unos 4.800 km de caminos unidos, sin saltos: de Punta del Este y Piriápolis a Montevideo, Colonia, Buenos Aires, Rosario, Córdoba, Mendoza, Neuquén y la Ruta 40 por los Siete Lagos. Cruzá por el puente pagando la aduana o viajá a bordo del Buquebus. En el camino hay cerros, castillos, iglesias, monumentos, esculturas y miradores. Manejá, caminá por adentro mientras otro conduce, cociná distintas recetas paso a paso y dormí: el cansancio obliga a turnarse. Ganá dinero con encargos, pintando casas, juntando basura, vendiendo comida o fotografiando animales. Modo libre para empezar donde quieras del mapa, personaje a elección, luces y señaleros, GPS con destino, motorhome decorable, clima cambiante y gráficos de Cartón a 4K. Hasta 6 personas, o solo. Es una beta: puede tener errores.",
+      "version": "0.5",
+      "desc": "Viaje cooperativo en motorhome por rutas reales de Uruguay y Argentina, todo en primera persona. Unos 4.800 km de caminos unidos, sin saltos: de Punta del Este y Piriápolis a Montevideo, Colonia, Buenos Aires, Rosario, Córdoba, Mendoza, Neuquén y la Ruta 40 por los Siete Lagos. Cruzá por el puente pagando la aduana o viajá a bordo del Buquebus. En el camino hay cerros, castillos, iglesias, monumentos, esculturas y miradores. Manejá, caminá por adentro mientras otro conduce, cociná distintas recetas paso a paso y dormí: el cansancio obliga a turnarse. Ganá dinero con encargos, pintando casas, juntando basura, vendiendo comida o fotografiando animales. Modo libre para empezar donde quieras del mapa, personaje a elección, luces y señaleros, GPS con destino, motorhome decorable, día y noche, tormentas eléctricas y gráficos de Cartón a 4K. La radio tiene cuatro emisoras con música original de ElMercas y locutores que dan la hora y el clima. Con chat de voz por proximidad: te oyen los que están cerca. Hasta 6 personas, o solo. Es una beta: puede tener errores.",
       "img": "img/rumbo.png",
       "logo": "img/rumbo.png",
       "portada": "img/rumbo-portada.jpg",
       "heroImg": "img/rumbo-fondo.jpg",
       "fondo": "#0f1722",
       "acento": "#e2552f",
-      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión. 2) Uno entra en «Crear partida»; el código de 5 letras aparece arriba a la izquierda. 3) Los demás entran en «Partidas online» y la eligen de la lista o escriben el código. Al crear una partida, tu dirección IP se comparte cifrada para que los demás puedan conectarse. Si algún router no deja pasar: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y escriban la IP de VPN de quien creó la partida. Si Windows pregunta por el firewall, permití el acceso. Las teclas se ven y se cambian en «Controles». En el GPS (G), hacé clic en un lugar para que te guíe. Las rutas siguen de una a otra manejando; el pasaje del barco se compra en las terminales de Colonia, Montevideo y Buenos Aires. ¿Va lento? Bajá los gráficos en el menú.",
+      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión. 2) Uno entra en «Crear partida»; el código de 5 letras aparece arriba a la izquierda. 3) Los demás entran en «Partidas online» y la eligen de la lista o escriben el código. Al crear una partida, tu dirección IP se comparte cifrada para que los demás puedan conectarse. Si algún router no deja pasar: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y escriban la IP de VPN de quien creó la partida. Si Windows pregunta por el firewall, permití el acceso. Para hablar mantené V; el micrófono se elige y se prueba en «Chat de voz». La radio se cambia con N y el volumen con coma y punto. Las teclas se ven y se cambian en «Controles». En el GPS (G), hacé clic en un lugar para que te guíe. Las rutas siguen de una a otra manejando; el pasaje del barco se compra en las terminales de Colonia, Montevideo y Buenos Aires. ¿Va lento? Bajá los gráficos en el menú.",
       "windows": {
         "exe": "RumboAlEste.exe",
         "conservar": [],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.4.zip.001",
-          "tam": 2178086734,
-          "sha256": "7993e6405ee79b0795b349c6d73034445254512e1d88387581ce5758d00c1f8a",
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.5.zip.001",
+          "tam": 2263817076,
+          "sha256": "f5f26a0dcd95a7259e5d4c4f1038468b6db9f85040b5bc73258f65e1b2bce483",
           "partes": [
             {
-              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.4.zip.001",
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.5.zip.001",
               "tam": 1900000000,
-              "sha256": "304f72b3ebbb331769044c62c3a479f2c0634e54aa5a20d5965bb60bfac85ceb"
+              "sha256": "081ae5358391ad21317fd399007ec0b981c709575683293f0be9dca56327542a"
             },
             {
-              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.4.zip.002",
-              "tam": 278086734,
-              "sha256": "8f9259cb83b14d81400960820443074bbacc9ff730e0f654653d702d36d48243"
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.5.zip.002",
+              "tam": 363817076,
+              "sha256": "df3d16d77c08f60c7db4071d269f369634a3b463a39b58f17133c81c6e2f53c9"
             }
           ]
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.4-manifiesto.json",
-        "parches": []
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.5-manifiesto.json",
+        "parches": [
+          {
+            "desde": "0.4",
+            "hasta": "0.5",
+            "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-parche-0.4-0.5.zip",
+            "tam": 273634657,
+            "sha256": "9247c637edd7b519de040c8e1197ada84b78a00e6f3b849ab0f1864be41a18eb"
+          }
+        ]
       },
       "capturas": [
         [
@@ -311,7 +319,7 @@
         ],
         [
           "img/rumbo-captura-4.jpg",
-          "Precordillera de Mendoza"
+          "Tormenta eléctrica"
         ],
         [
           "img/rumbo-captura-5.jpg",
@@ -319,7 +327,7 @@
         ],
         [
           "img/rumbo-captura-6.jpg",
-          "Llegando a Buenos Aires"
+          "De noche en la ruta"
         ]
       ]
     },
