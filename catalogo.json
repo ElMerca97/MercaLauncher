@@ -264,8 +264,8 @@
       "nombre": "Rumbo al Este (beta)",
       "genero": "Viajes y conducción",
       "plataforma": "Windows",
-      "version": "0.5",
-      "desc": "Viaje cooperativo en motorhome por rutas reales de Uruguay y Argentina, todo en primera persona. Unos 4.800 km de caminos unidos, sin saltos: de Punta del Este y Piriápolis a Montevideo, Colonia, Buenos Aires, Rosario, Córdoba, Mendoza, Neuquén y la Ruta 40 por los Siete Lagos. Cruzá por el puente pagando la aduana o viajá a bordo del Buquebus. En el camino hay cerros, castillos, iglesias, monumentos, esculturas y miradores. Manejá, caminá por adentro mientras otro conduce, cociná distintas recetas paso a paso y dormí: el cansancio obliga a turnarse. Ganá dinero con encargos, pintando casas, juntando basura, vendiendo comida o fotografiando animales. Modo libre para empezar donde quieras del mapa, personaje a elección, luces y señaleros, GPS con destino, motorhome decorable, día y noche, tormentas eléctricas y gráficos de Cartón a 4K. La radio tiene cuatro emisoras con música original de ElMercas y locutores que dan la hora y el clima. Con chat de voz por proximidad: te oyen los que están cerca. Hasta 6 personas, o solo. Es una beta: puede tener errores.",
+      "version": "0.6",
+      "desc": "Viaje cooperativo en motorhome por rutas reales de Uruguay y Argentina, todo en primera persona. Unos 7.800 km de caminos unidos, sin saltos. Uruguay de punta a punta, con las calles de sus ciudades y pueblos: Montevideo con toda la Rambla, Colonia, Punta del Este, La Paloma, Cabo Polonio, Minas, Florida, Durazno, Tacuarembó, Rivera, Treinta y Tres, Melo, Trinidad, Mercedes, Paysandú, Salto y Bella Unión. Del otro lado del río, Buenos Aires, Rosario, Córdoba capital y Villa Carlos Paz, Mendoza, Neuquén y la Ruta 40 por los Siete Lagos. Cruzá por el puente pagando la aduana o viajá a bordo del Buquebus. En el camino hay cerros, castillos, iglesias, monumentos, esculturas y miradores. Manejá, caminá por adentro mientras otro conduce, cociná distintas recetas paso a paso y dormí: el cansancio obliga a turnarse. Ganá dinero con encargos, pintando casas, juntando basura, vendiendo comida o fotografiando animales. Modo libre para empezar donde quieras del mapa, personaje a elección, luces y señaleros, GPS con destino, motorhome decorable, día y noche, tormentas eléctricas y gráficos de Cartón a 4K. La radio tiene cuatro emisoras con música original de ElMercas y locutores que dan la hora y el clima. Con chat de voz por proximidad: te oyen los que están cerca. Hasta 6 personas, o solo. Es una beta: puede tener errores.",
       "img": "img/rumbo.png",
       "logo": "img/rumbo.png",
       "portada": "img/rumbo-portada.jpg",
@@ -277,23 +277,28 @@
         "exe": "RumboAlEste.exe",
         "conservar": [],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.5.zip.001",
-          "tam": 2263817076,
-          "sha256": "f5f26a0dcd95a7259e5d4c4f1038468b6db9f85040b5bc73258f65e1b2bce483",
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.6.zip.001",
+          "tam": 3974300559,
+          "sha256": "592b222763d5b564bf760a6a8aa162b815536309f398f3594f09b768743f8366",
           "partes": [
             {
-              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.5.zip.001",
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.6.zip.001",
               "tam": 1900000000,
-              "sha256": "081ae5358391ad21317fd399007ec0b981c709575683293f0be9dca56327542a"
+              "sha256": "ec96a8c2846597dcf5cee8b69e96edbbe113f13048b74cddb64788f017dc1e08"
             },
             {
-              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.5.zip.002",
-              "tam": 363817076,
-              "sha256": "df3d16d77c08f60c7db4071d269f369634a3b463a39b58f17133c81c6e2f53c9"
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.6.zip.002",
+              "tam": 1900000000,
+              "sha256": "7a938a578556d3408b509a69d706d351ab739b93ad8a44beb4cb2803b5924f0e"
+            },
+            {
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.6.zip.003",
+              "tam": 174300559,
+              "sha256": "378d8377b784232e399c55fbbda4be0fd7dca2b020cbd2894576becc2fc1ead5"
             }
           ]
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.5-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.6-manifiesto.json",
         "parches": [
           {
             "desde": "0.4",
@@ -315,7 +320,7 @@
         ],
         [
           "img/rumbo-captura-3.jpg",
-          "Decorá el motorhome"
+          "Una calle de Florida"
         ],
         [
           "img/rumbo-captura-4.jpg",
@@ -327,7 +332,7 @@
         ],
         [
           "img/rumbo-captura-6.jpg",
-          "De noche en la ruta"
+          "Pocitos, Montevideo"
         ]
       ]
     },
