@@ -8,8 +8,8 @@
       "nombre": "Manager Creadores",
       "genero": "Mánager de fútbol",
       "plataforma": "Windows",
-      "version": "1.22",
-      "desc": "Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Ser Leyenda en mundo abierto: caminá por Maldonado a escala real, entrená, y presentate en la sede de los clubes. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, los estadios Centenario, Campeón del Siglo y Gran Parque Central, Maracaná, Wembley, San Siro, Arena de Múnich y Estadio Azteca, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.",
+      "version": "1.23",
+      "desc": "Arma tu plantel, define la táctica y lleva a tu club a lo más alto. Ser Leyenda en mundo abierto: recorré Maldonado a escala real, de día y de noche, a pie o en tu propio vehículo, entrená, y presentate en la sede de los clubes. Dos ligas, fútbol 8 u 11, torneos con sorteo, leyendas del fútbol, final con entrega de copa y tanda de penales, los estadios Centenario, Campeón del Siglo y Gran Parque Central, Maracaná, Wembley, San Siro, Arena de Múnich y Estadio Azteca, menús nuevos con los colores de cada club, 10 pelotas para elegir, tiros libres con efecto y partido rápido para 2 jugadores.",
       "img": "img/manager-creadores.png",
       "logo": "img/manager-creadores.png",
       "portada": "img/mc-portada.jpg",
@@ -26,11 +26,11 @@
           "%LOCALAPPDATA%\\ManagerCreadores"
         ],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.22.zip",
-          "tam": 270573638,
-          "sha256": "106696b92dfced81a6cee0bdd7e2dcccace9402a0aca007048fd71b0aa72b539"
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.23.zip",
+          "tam": 273460656,
+          "sha256": "db96e0cd369693dca1dafb836e91dc73969b50b9ce8d0b9d297e65f54074e121"
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.22-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-1.23-manifiesto.json",
         "parches": [
           {
             "desde": "1.15",
@@ -80,6 +80,13 @@
             "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-parche-1.21-1.22.zip",
             "tam": 45272105,
             "sha256": "efdf09ccc767c102770f7002430561d1107a2eb2a4f46db4ca67724f81128be3"
+          },
+          {
+            "desde": "1.22",
+            "hasta": "1.23",
+            "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ManagerCreadores-parche-1.22-1.23.zip",
+            "tam": 27543576,
+            "sha256": "f6bbf63e73b71044b6ab6141f87878dc27c3ed28430c5276078a448104f0bad8"
           }
         ]
       }
