@@ -264,8 +264,8 @@
       "nombre": "Rumbo al Este (beta)",
       "genero": "Viajes y conducción",
       "plataforma": "Windows",
-      "version": "0.7",
-      "desc": "Viaje cooperativo en motorhome por rutas reales de Uruguay y Argentina, todo en primera persona. Unos 10.158 km de caminos unidos, sin saltos. Uruguay completo por sus rutas nacionales, con las calles de sus ciudades y pueblos: Montevideo con toda la Rambla, Colonia, Punta del Este, La Paloma, Minas, Florida, Durazno, Tacuarembó, Rivera, Treinta y Tres, Melo, Trinidad, Mercedes, Paysandú, Salto y Bella Unión. Del otro lado del río, Buenos Aires, Rosario, Córdoba capital y Villa Carlos Paz, Mendoza, Neuquén y la Ruta 40 por los Siete Lagos. Cruzá por el puente pagando la aduana o viajá a bordo del Buquebus. En el camino hay cerros, castillos, iglesias, monumentos, esculturas y miradores. Maldonado y Villa Carlos Paz tienen casi todos sus edificios reales, en su lugar y con su altura aproximada: Punta del Este, La Barra y su puente ondulante, Casapueblo, Piriápolis, San Carlos, el Reloj Cucú. Manejá, caminá por adentro mientras otro conduce, cociná distintas recetas paso a paso y dormí: el cansancio obliga a turnarse. Ganá dinero con encargos, pintando casas, juntando basura, vendiendo comida o fotografiando animales. Modo libre para empezar donde quieras del mapa, personaje a elección, luces y señaleros, GPS con destino, motorhome decorable, día y noche, tormentas eléctricas y gráficos de Cartón a 4K. La radio, las luces y el GPS del tablero se usan mirándolos. La radio tiene cuatro emisoras con música original de ElMercas y locutores que dan la hora y el clima. Con chat de voz por proximidad: te oyen los que están cerca. Hasta 6 personas, o solo. Es una beta: puede tener errores.",
+      "version": "0.8",
+      "desc": "Viaje cooperativo en motorhome por rutas reales de Uruguay y Argentina, todo en primera persona. Unos 11.217 km de caminos unidos, sin saltos. Uruguay completo por sus rutas nacionales, con las calles de sus ciudades y pueblos: Montevideo con toda la Rambla, Colonia, Punta del Este, La Paloma, Minas, Florida, Durazno, Tacuarembó, Rivera, Treinta y Tres, Melo, Trinidad, Mercedes, Paysandú, Salto y Bella Unión. Del otro lado del río, Argentina también con las calles de sus ciudades y pueblos: Buenos Aires, el oeste de Rosario, Córdoba capital, Villa Carlos Paz y las sierras (Alta Gracia, Calamuchita, Jesús María, La Falda), Luján de Cuyo en Mendoza, Neuquén, la Ruta 2 hasta Mar del Plata y la Ruta 40 por los Siete Lagos, Bariloche, El Bolsón y Esquel. Cruzá por el puente pagando la aduana o viajá a bordo del Buquebus. En el camino hay cerros, castillos, iglesias, monumentos, esculturas y miradores. Maldonado y Villa Carlos Paz tienen casi todos sus edificios reales, en su lugar y con su altura aproximada: Punta del Este, La Barra y su puente ondulante, Casapueblo, Piriápolis, San Carlos, el Reloj Cucú. Manejá, caminá por adentro mientras otro conduce, cociná distintas recetas paso a paso y dormí: el cansancio obliga a turnarse. Ganá dinero con encargos, pintando casas, juntando basura, vendiendo comida o fotografiando animales. Modo libre para empezar donde quieras del mapa, personaje a elección, luces y señaleros, GPS con destino, motorhome decorable, día y noche, tormentas eléctricas y gráficos de Cartón a 4K. La radio, las luces y el GPS del tablero se usan mirándolos. La radio tiene cuatro emisoras con música original de ElMercas y locutores que dan la hora y el clima. Con chat de voz por proximidad: te oyen los que están cerca. Hasta 6 personas, o solo. Es una beta: puede tener errores.",
       "img": "img/rumbo.png",
       "logo": "img/rumbo.png",
       "portada": "img/rumbo-portada.jpg",
@@ -277,28 +277,33 @@
         "exe": "RumboAlEste.exe",
         "conservar": [],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.7.zip.001",
-          "tam": 5487980995,
-          "sha256": "ced898045af9f949e6cae97eb8a837a482864633bef2e7c7dcfda6eeb7149036",
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.8.zip.001",
+          "tam": 7325785773,
+          "sha256": "9a7d1849b15de5c932319a4b1540c4b4ef8a15ad49e11b41bdd57bee3595214f",
           "partes": [
             {
-              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.7.zip.001",
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.8.zip.001",
               "tam": 1900000000,
-              "sha256": "375c3a6f86a0d4685ff6d13bdc7045225d3fe3788fa236202fd99113b78da81a"
+              "sha256": "36c56607be9281937a4c31e979249a592ea5503ef090f049f3d06eb91af80082"
             },
             {
-              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.7.zip.002",
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.8.zip.002",
               "tam": 1900000000,
-              "sha256": "1973ffd45c18d7d23d3eed700ef2d47ef736c3ef096bd3082766de4e070e10a3"
+              "sha256": "caae88a0a8f8d1d7a700d43d23985981db234d56acdc3ed8567a8ae14674ef38"
             },
             {
-              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.7.zip.003",
-              "tam": 1687980995,
-              "sha256": "17301201a2e3ed5098956967803154fd1c65fbfb8ca1bd33a9c7e557fb41811f"
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.8.zip.003",
+              "tam": 1900000000,
+              "sha256": "19586e2f4ae8ef2851e21253e1be898d5f4591b4a32ceb4139373a8ba91c93a9"
+            },
+            {
+              "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.8.zip.004",
+              "tam": 1625785773,
+              "sha256": "74ba0c0ccb770f86d25a106ce7345489cff7113de2b0c4e22e73ff047b77f365"
             }
           ]
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.7-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/RumboAlEste-0.8-manifiesto.json",
         "parches": [
           {
             "desde": "0.4",
@@ -316,7 +321,7 @@
         ],
         [
           "img/rumbo-captura-2.jpg",
-          "El castillo de Piria"
+          "Ruta 40 Sur, cerca de Bariloche"
         ],
         [
           "img/rumbo-captura-3.jpg",
