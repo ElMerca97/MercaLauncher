@@ -143,7 +143,7 @@ const sinResultados = () => vacio('buscar', 'No hay juegos que coincidan', 'Prob
 // ---------- secciones ----------
 const SECCIONES = [
   { id: 'inicio', nombre: 'Inicio' }, { id: 'biblioteca', nombre: 'Biblioteca' }, { id: 'todos', nombre: 'Todos los juegos' },
-  { id: 'favoritos', nombre: 'Favoritos' }, { id: 'descargas', nombre: 'Descargas' }, { id: 'config', nombre: 'Configuración', sep: true },
+  { id: 'favoritos', nombre: 'Favoritos' }, { id: 'descargas', nombre: 'Descargas' }, { id: 'foro', nombre: 'Foro' }, { id: 'config', nombre: 'Configuración', sep: true },
 ];
 let destacado = 0, rotacion = null;
 
@@ -243,7 +243,8 @@ function vistaJuego(id) {
       </div>
     </section>
     <div class="datos escalonar">${j.version ? dato('Versión', esc(j.version)) : ''}${dato('Tipo', esc(j.tipo))}${dato('Tamaño', tamTexto(bytesDe(j)))}${dato('Plataforma', esc(j.plataforma))}${dato('Archivos', j.archivos.length)}${dato('Descargas en GitHub', bajadas === null ? '—' : bajadas.toLocaleString('es'))}</div>
-    ${j.capturas ? `<h2 class="sub">Capturas</h2><div class="capturas">${j.capturas.map(([src, texto]) => `<a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${esc(texto)}" loading="lazy"></a>`).join('')}</div>` : ''}`;
+    ${j.capturas ? `<h2 class="sub">Capturas</h2><div class="capturas">${j.capturas.map(([src, texto]) => `<a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${esc(texto)}" loading="lazy"></a>`).join('')}</div>` : ''}
+    ${foroDeJuego(j)}`;
 }
 
 function vistaConfig() {
@@ -284,6 +285,7 @@ function render() {
     descargas: vistaDescargas,
     config: vistaConfig,
     juego: () => vistaJuego(id),
+    foro: () => vistaForo(id),
   };
   const vista = $('#vista'), clave = location.hash || '#/inicio';
   const desplazamiento = scrollY;
@@ -354,4 +356,4 @@ document.addEventListener('visibilitychange', programarRotacion);
 const aplicarConfig = () => document.body.classList.toggle('sin-anim', !config.animaciones);
 addEventListener('hashchange', render);
 aplicarConfig();
-render();
+addEventListener('DOMContentLoaded', render); // espera a foro.js

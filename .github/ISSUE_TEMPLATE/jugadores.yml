@@ -1,0 +1,16 @@
+name: "Buscar jugadores"
+description: "Armá partida para los juegos en línea"
+labels: ["jugadores"]
+body:
+  - type: input
+    id: juego
+    attributes:
+      label: Juego
+      description: Sobre qué juego es. Dejalo vacío si es sobre el launcher o algo general.
+  - type: textarea
+    id: mensaje
+    attributes:
+      label: Mensaje
+      description: "Decí a qué juego, versión y horario. No publiques tu IP ni datos personales: pasalos en privado."
+    validations:
+      required: true

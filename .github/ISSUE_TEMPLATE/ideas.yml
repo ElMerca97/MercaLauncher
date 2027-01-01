@@ -1,0 +1,16 @@
+name: "Ideas"
+description: "Qué te gustaría que tenga un juego"
+labels: ["ideas"]
+body:
+  - type: input
+    id: juego
+    attributes:
+      label: Juego
+      description: Sobre qué juego es. Dejalo vacío si es sobre el launcher o algo general.
+  - type: textarea
+    id: mensaje
+    attributes:
+      label: Mensaje
+      description: "Contá tu idea y por qué estaría buena. Es público: no pongas datos personales."
+    validations:
+      required: true

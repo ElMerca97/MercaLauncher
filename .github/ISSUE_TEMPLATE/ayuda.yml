@@ -1,0 +1,16 @@
+name: "Ayuda y errores"
+description: "Algo no anda o no sabés cómo seguir"
+labels: ["ayuda"]
+body:
+  - type: input
+    id: juego
+    attributes:
+      label: Juego
+      description: Sobre qué juego es. Dejalo vacío si es sobre el launcher o algo general.
+  - type: textarea
+    id: mensaje
+    attributes:
+      label: Mensaje
+      description: "Contá qué hiciste, qué pasó y qué versión tenés. Podés arrastrar capturas. Es público: no pongas datos personales."
+    validations:
+      required: true

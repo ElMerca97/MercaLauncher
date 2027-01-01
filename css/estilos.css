@@ -307,3 +307,9 @@ body.sin-anim *, body.sin-anim *::before, body.sin-anim *::after { animation: no
 
 .capturas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
 .capturas img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: var(--r-s); }
+
+/* muchos juegos: las miniaturas van debajo del texto y, si no entran, se deslizan */
+.hero-mini { max-width: calc(100% - 40px); overflow-x: auto; scrollbar-width: none; padding-top: 4px; }
+.mini { flex: none; }
+@media (min-width: 761px) and (max-width: 1620px) { .hero-info { padding-bottom: 150px; } }
+.vacio .btn svg { width: 20px; height: 20px; color: inherit; margin: 0; opacity: 1; }

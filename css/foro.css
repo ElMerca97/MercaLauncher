@@ -1,0 +1,25 @@
+/* Foro (el mismo archivo en la web y en el escritorio) */
+.foro-acc { display: flex; gap: 10px; flex: none; }
+.foro-lista { display: grid; gap: 10px; }
+.foro-fila { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center; padding: 14px 18px; border-radius: var(--r); background: var(--sup); border: 1px solid var(--linea); text-decoration: none; transition: background .2s, border-color .2s; }
+.foro-fila:hover { background: var(--sup2); border-color: var(--prim); }
+.foro-fila > div, .foro-post > div { min-width: 0; }
+.foro-fila h3 { margin: 0 0 3px; font-size: 1rem; overflow-wrap: anywhere; }
+.foro-fila small, .foro-post small { color: var(--mut); }
+.foro-fila .etiquetas { margin: 8px 0 0; }
+.foro-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--sup2); display: grid; place-items: center; color: var(--mut); flex: none; }
+.foro-cuenta { text-align: center; color: var(--mut); font-size: .76rem; }
+.foro-cuenta b { display: block; font-size: 1.15rem; color: var(--txt); }
+.foro-post { display: grid; grid-template-columns: auto 1fr; gap: 16px; padding: 18px; margin-bottom: 10px; border-radius: var(--r); background: var(--sup); border: 1px solid var(--linea); }
+.foro-texto { margin-top: 8px; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.55; }
+.foro-texto a { color: var(--prim2); }
+.foro-texto img { max-height: 420px; border-radius: var(--r-s); }
+.foro-texto code { background: var(--fondo); padding: 1px 6px; border-radius: 5px; }
+.foro-responder { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 18px; }
+.foro-responder small { color: var(--mut); }
+.foro-pie { margin-top: 14px; }
+.foro-error { margin-bottom: 16px; }
+a.pastilla { text-decoration: none; display: inline-flex; align-items: center; }
+a.pastilla[aria-current] { background: var(--prim); border-color: var(--prim); color: #fff; }
+a.chip { text-decoration: none; }
+@media (max-width: 720px) { .foro-fila { grid-template-columns: auto 1fr; } .foro-cuenta { grid-column: 2; text-align: left; } .foro-cuenta b { display: inline; margin-right: 5px; font-size: .9rem; } }

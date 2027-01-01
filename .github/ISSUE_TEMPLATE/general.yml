@@ -1,0 +1,16 @@
+name: "General"
+description: "Charla sobre los juegos y el launcher"
+labels: ["general"]
+body:
+  - type: input
+    id: juego
+    attributes:
+      label: Juego
+      description: Sobre qué juego es. Dejalo vacío si es sobre el launcher o algo general.
+  - type: textarea
+    id: mensaje
+    attributes:
+      label: Mensaje
+      description: "Lo que escribas es público: no pongas datos personales."
+    validations:
+      required: true
