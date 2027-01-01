@@ -204,24 +204,24 @@
       "nombre": "Shooter Voxel (beta)",
       "genero": "Shooter de defensa",
       "plataforma": "Windows",
-      "version": "0.2",
-      "desc": "Shooter en primera persona donde todo se rompe. Defendé la muralla y lo que guarda el pueblo (un rey, una hoguera, una reliquia o la llama de un faro) contra oleadas de zombies, robots, aliens y bestias que salen todos juntos, y contra el Coloso. Campaña de cinco misiones que sigue la historia de mapa en mapa, o partidas libres sin final. Nueve armas con miras, un herrero que vende armas y mejoras, y un reclutador: contratá soldados y elegí quién dispara y quién repara la muralla. Solo o en cooperativo de hasta 4 jugadores. Es una beta: puede tener errores.",
+      "version": "0.3",
+      "desc": "Shooter en primera persona donde todo se rompe. Defendé la muralla y lo que guarda el pueblo (un rey, una hoguera, una reliquia o la llama de un faro) contra oleadas de zombies, robots, aliens y bestias que salen todos juntos, y contra el Coloso. Campaña de cinco misiones, cada una más difícil que la anterior, con un final en el que los muertos se levantan; o partidas libres sin final. Nueve armas con miras, un herrero que vende armas y mejoras, y un reclutador: contratá soldados y elegí quién dispara y quién repara la muralla. Solo o en cooperativo de hasta 4 jugadores. Es una beta: puede tener errores.",
       "img": "img/voxel.png",
       "logo": "img/voxel.png",
       "portada": "img/voxel-portada.jpg",
       "heroImg": "img/voxel-fondo.jpg",
       "fondo": "#1a1210",
       "acento": "#ffb347",
-      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión (la 0.2 no se conecta con la 0.1). 2) Uno entra en Multijugador > Crear partida (o en Campaña > Jugar con amigos) y pasa la IP que aparece ahí. 3) Los demás la escriben y tocan Unirse. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen la IP de la VPN; o quien crea la partida abre el puerto UDP 24565 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permití el acceso. Si va lento: Opciones > Efectos de luz > Bajos.",
+      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión (la 0.3 no se conecta con las anteriores). 2) Uno entra en Multijugador > Crear partida (o en Campaña > Jugar con amigos) y pasa la IP que aparece ahí. 3) Los demás la escriben y tocan Unirse. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen la IP de la VPN; o quien crea la partida abre el puerto UDP 24565 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permití el acceso. Si va lento: Opciones > Efectos de luz > Bajos.",
       "windows": {
         "exe": "ShooterVoxel.exe",
         "conservar": [],
         "completo": {
-          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterVoxel-0.2.zip",
-          "tam": 77628855,
-          "sha256": "f94899e96f6ac98d6e2f0140512343b8fdfc2ffc00cc4c02c3af7c7719fe7533"
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterVoxel-0.3.zip",
+          "tam": 77630104,
+          "sha256": "5a39df9beb8b70ac152b82b362359f38ed8346f05db114c65a51a7bfa18aa743"
         },
-        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterVoxel-0.2-manifiesto.json",
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterVoxel-0.3-manifiesto.json",
         "parches": [
           {
             "desde": "0.1",
@@ -229,6 +229,13 @@
             "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterVoxel-parche-0.1-0.2.zip",
             "tam": 77627874,
             "sha256": "dee392b6ea77a36fe04df30bb1b9027053421b0dd6d788a56d9a9e768a14c9e9"
+          },
+          {
+            "desde": "0.2",
+            "hasta": "0.3",
+            "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterVoxel-parche-0.2-0.3.zip",
+            "tam": 77629123,
+            "sha256": "77d01ce444a29119cd1213c04feba535a7c5be65169ff5498046c4a062f75eb1"
           }
         ]
       },
@@ -236,6 +243,10 @@
         [
           "img/voxel-captura-1.jpg",
           "El Coloso llega a la muralla"
+        ],
+        [
+          "img/voxel-captura-13.jpg",
+          "La última misión: los muertos se levantan"
         ],
         [
           "img/voxel-captura-10.jpg",

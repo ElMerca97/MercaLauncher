@@ -54,15 +54,16 @@ const JUEGOS = [
     archivos: ['ShooterTactico-0.2.zip'],
   },
   {
-    id: 'shooter-voxel', nombre: 'Shooter Voxel (beta)', genero: 'Shooter de defensa', plataforma: 'Windows', version: '0.2',
+    id: 'shooter-voxel', nombre: 'Shooter Voxel (beta)', genero: 'Shooter de defensa', plataforma: 'Windows', version: '0.3',
     tam: '74 MB', tipo: 'Zip',
-    desc: 'Shooter en primera persona donde todo se rompe. Defendé la muralla y lo que guarda el pueblo (un rey, una hoguera, una reliquia o la llama de un faro) contra oleadas de zombies, robots, aliens y bestias que salen todos juntos, y contra el Coloso. Campaña de cinco misiones que sigue la historia de mapa en mapa, o partidas libres sin final. Nueve armas con miras, un herrero que vende armas y mejoras, y un reclutador: contratá soldados y elegí quién dispara y quién repara la muralla. Solo o en cooperativo de hasta 4 jugadores. Es una beta: puede tener errores.',
+    desc: 'Shooter en primera persona donde todo se rompe. Defendé la muralla y lo que guarda el pueblo (un rey, una hoguera, una reliquia o la llama de un faro) contra oleadas de zombies, robots, aliens y bestias que salen todos juntos, y contra el Coloso. Campaña de cinco misiones, cada una más difícil que la anterior, con un final en el que los muertos se levantan; o partidas libres sin final. Nueve armas con miras, un herrero que vende armas y mejoras, y un reclutador: contratá soldados y elegí quién dispara y quién repara la muralla. Solo o en cooperativo de hasta 4 jugadores. Es una beta: puede tener errores.',
     img: 'img/voxel.png', logo: 'img/voxel.png',
     portada: 'img/voxel-portada.jpg', heroImg: 'img/voxel-fondo.jpg',
     fondo: '#1a1210', acento: '#ffb347',
-    nota: 'Descomprimí el zip y abrí ShooterVoxel.exe. Cómo jugar multijugador: 1) Todos instalan la misma versión (la 0.2 no se conecta con la 0.1). 2) Uno entra en Multijugador > Crear partida (o en Campaña > Jugar con amigos) y pasa la IP que aparece ahí. 3) Los demás la escriben y tocan Unirse. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen la IP de la VPN; o quien crea la partida abre el puerto UDP 24565 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permití el acceso. Si va lento: Opciones > Efectos de luz > Bajos.',
+    nota: 'Descomprimí el zip y abrí ShooterVoxel.exe. Cómo jugar multijugador: 1) Todos instalan la misma versión (la 0.3 no se conecta con las anteriores). 2) Uno entra en Multijugador > Crear partida (o en Campaña > Jugar con amigos) y pasa la IP que aparece ahí. 3) Los demás la escriben y tocan Unirse. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen la IP de la VPN; o quien crea la partida abre el puerto UDP 24565 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permití el acceso. Si va lento: Opciones > Efectos de luz > Bajos.',
     capturas: [
       ['img/voxel-captura-1.jpg', 'El Coloso llega a la muralla'],
+      ['img/voxel-captura-13.jpg', 'La última misión: los muertos se levantan'],
       ['img/voxel-captura-10.jpg', 'Soldados contratados en la muralla'],
       ['img/voxel-captura-2.jpg', 'El paso helado'],
       ['img/voxel-captura-3.jpg', 'El templo del desierto'],
@@ -75,7 +76,7 @@ const JUEGOS = [
       ['img/voxel-captura-8.jpg', 'El rey'],
       ['img/voxel-captura-9.jpg', 'La reliquia de la pirámide'],
     ],
-    archivos: ['ShooterVoxel-0.2.zip'],
+    archivos: ['ShooterVoxel-0.3.zip'],
   },
   {
     id: 'mision-time', nombre: 'Misión: Time (beta)', genero: 'Acción histórica', plataforma: 'Windows', version: '0.2',
