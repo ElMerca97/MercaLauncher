@@ -200,6 +200,70 @@
       ]
     },
     {
+      "id": "shooter-voxel",
+      "nombre": "Shooter Voxel (beta)",
+      "genero": "Shooter de defensa",
+      "plataforma": "Windows",
+      "version": "0.1",
+      "desc": "Shooter en primera persona donde todo se rompe. Defendé la muralla y lo que guarda el pueblo (un rey, una hoguera, una reliquia o la llama de un faro) contra oleadas de zombies, robots, aliens y bestias, y contra el Coloso, que vuelve cada cinco oleadas. Cinco mapas con su propio clima, nueve armas con miras, un herrero que vende armas y mejoras, una muralla que se repara a mano y una historia con introducción narrada. Solo o en cooperativo de hasta 4 jugadores. Es una beta: puede tener errores.",
+      "img": "img/voxel.png",
+      "logo": "img/voxel.png",
+      "portada": "img/voxel-portada.jpg",
+      "heroImg": "img/voxel-fondo.jpg",
+      "fondo": "#1a1210",
+      "acento": "#ffb347",
+      "nota": "Cómo jugar multijugador: 1) Todos instalan la misma versión. 2) Uno entra en Multijugador > Crear partida y pasa la IP que aparece ahí. 3) Los demás la escriben y tocan Unirse. 4) Por internet: conéctense todos a una misma VPN (Radmin VPN, ZeroTier) y usen la IP de la VPN; o quien crea la partida abre el puerto UDP 24565 en su router y pasa su IP pública. Si Windows pregunta por el firewall, permití el acceso. Si va lento: Opciones > Efectos de luz > Bajos.",
+      "windows": {
+        "exe": "ShooterVoxel.exe",
+        "conservar": [],
+        "completo": {
+          "url": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterVoxel-0.1.zip",
+          "tam": 77579896,
+          "sha256": "822164a15c0191c6d0b2242e41da4a99a4c98b4e9db7ef37cf04b12c03113fc2"
+        },
+        "manifiesto": "https://github.com/ElMerca97/MercaLauncher/releases/download/v1/ShooterVoxel-0.1-manifiesto.json",
+        "parches": []
+      },
+      "capturas": [
+        [
+          "img/voxel-captura-1.jpg",
+          "El Coloso llega a la muralla"
+        ],
+        [
+          "img/voxel-captura-2.jpg",
+          "El paso helado"
+        ],
+        [
+          "img/voxel-captura-3.jpg",
+          "El templo del desierto"
+        ],
+        [
+          "img/voxel-captura-4.jpg",
+          "El faro, en plena tormenta"
+        ],
+        [
+          "img/voxel-captura-5.jpg",
+          "La tienda del herrero"
+        ],
+        [
+          "img/voxel-captura-6.jpg",
+          "La gran hoguera"
+        ],
+        [
+          "img/voxel-captura-7.jpg",
+          "El faro"
+        ],
+        [
+          "img/voxel-captura-8.jpg",
+          "El rey"
+        ],
+        [
+          "img/voxel-captura-9.jpg",
+          "La reliquia de la pirámide"
+        ]
+      ]
+    },
+    {
       "id": "mision-time",
       "nombre": "Misión: Time (beta)",
       "genero": "Acción histórica",
